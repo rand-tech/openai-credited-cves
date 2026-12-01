@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 199**
+**CURRENT CVE COUNT: 227**
 
 ## Distributions
 
@@ -36,6 +36,34 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-115422](https://www.cve.org/CVERecord?id=CVE-2026-115422) | 2026-11-30 | Red Hat | Red Hat Enterprise Linux 7 Extended Lifecycle Support | 9.8 |  | Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue. |
+| [CVE-2026-136703](https://www.cve.org/CVERecord?id=CVE-2026-136703) | 2026-11-25 | Red Hat | Red Hat Build of Keycloak | 4.3 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
+| [CVE-2026-136451](https://www.cve.org/CVERecord?id=CVE-2026-136451) | 2026-11-25 | Red Hat | Red Hat Build of Keycloak | 6.8 |  | Red Hat would like to thank Bruno Oliveira(abstractj) in collaboration with OpenAI for reporting this issue. |
+| [CVE-2026-136227](https://www.cve.org/CVERecord?id=CVE-2026-136227) | 2026-11-24 | Mozilla | Thunderbird | 4.3 |  | Jeffrey Crowell - OpenAI Codex Security |
+| [CVE-2026-135609](https://www.cve.org/CVERecord?id=CVE-2026-135609) | 2026-11-24 | Mozilla | Firefox | 8.2 |  | OpenAI Security Research |
+| [CVE-2026-135608](https://www.cve.org/CVERecord?id=CVE-2026-135608) | 2026-11-24 | Mozilla | Firefox |  |  | OpenAI Security Research |
+| [CVE-2026-135581](https://www.cve.org/CVERecord?id=CVE-2026-135581) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | Hyeonjun Ahn, OpenAI Codex Security (kylebot) and dodoh4t |
+| [CVE-2026-135551](https://www.cve.org/CVERecord?id=CVE-2026-135551) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Security Research |
+| [CVE-2026-135550](https://www.cve.org/CVERecord?id=CVE-2026-135550) | 2026-11-24 | Mozilla | Firefox | 7.1 |  | OpenAI Security Research |
+| [CVE-2026-135549](https://www.cve.org/CVERecord?id=CVE-2026-135549) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Security Research |
+| [CVE-2026-135548](https://www.cve.org/CVERecord?id=CVE-2026-135548) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Security Research |
+| [CVE-2026-135547](https://www.cve.org/CVERecord?id=CVE-2026-135547) | 2026-11-24 | Mozilla | Firefox | 9.6 |  | OpenAI Security Research |
+| [CVE-2026-135546](https://www.cve.org/CVERecord?id=CVE-2026-135546) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Security Research |
+| [CVE-2026-135545](https://www.cve.org/CVERecord?id=CVE-2026-135545) | 2026-11-24 | Mozilla | Firefox | 7.1 |  | OpenAI Security Research |
+| [CVE-2026-135544](https://www.cve.org/CVERecord?id=CVE-2026-135544) | 2026-11-24 | Mozilla | Firefox | 7.1 |  | OpenAI Security Research |
+| [CVE-2026-135543](https://www.cve.org/CVERecord?id=CVE-2026-135543) | 2026-11-24 | Mozilla | Firefox | 7.1 |  | OpenAI Security Research |
+| [CVE-2026-135526](https://www.cve.org/CVERecord?id=CVE-2026-135526) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (kylebot) |
+| [CVE-2026-135524](https://www.cve.org/CVERecord?id=CVE-2026-135524) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (kylebot) |
+| [CVE-2026-135523](https://www.cve.org/CVERecord?id=CVE-2026-135523) | 2026-11-24 | Mozilla | Firefox | 7.1 |  | OpenAI Codex Security (kylebot) |
+| [CVE-2026-135522](https://www.cve.org/CVERecord?id=CVE-2026-135522) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (kylebot) |
+| [CVE-2026-135515](https://www.cve.org/CVERecord?id=CVE-2026-135515) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | Amy Burnett of OpenAI |
+| [CVE-2026-135261](https://www.cve.org/CVERecord?id=CVE-2026-135261) | 2026-11-23 | MISP | MISP | 6.9 |  | Francois-Xavier Stellamans from the NATO Cyber Security Centre with OpenAI Daybreak support (using GPT5.6-Cyber) \| iglocska \| Claude Opus 5.5 |
+| [CVE-2026-135260](https://www.cve.org/CVERecord?id=CVE-2026-135260) | 2026-11-23 | MISP | MISP | 6.9 |  | Francois-Xavier Stellamans from the NATO Cyber Security Centre with OpenAI Daybreak support (using GPT5.6-Cyber) \| iglocska \| Claude Opus 5.5 |
+| [CVE-2026-135259](https://www.cve.org/CVERecord?id=CVE-2026-135259) | 2026-11-23 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans from the NATO Cyber Security Centre with OpenAI Daybreak support (using GPT5.6-Cyber) \| iglocska \| Claude Opus 5.5 |
+| [CVE-2026-135258](https://www.cve.org/CVERecord?id=CVE-2026-135258) | 2026-11-23 | MISP | MISP | 7.1 |  | Francois-Xavier Stellamans from the NATO Cyber Security Centre with OpenAI Daybreak support (using GPT5.6-Cyber) \| iglocska \| Claude Opus 5.5 |
+| [CVE-2026-133226](https://www.cve.org/CVERecord?id=CVE-2026-133226) | 2026-11-20 | Red Hat | Red Hat Build of Keycloak | 4.3 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
+| [CVE-2026-133225](https://www.cve.org/CVERecord?id=CVE-2026-133225) | 2026-11-20 | Red Hat | Red Hat Build of Keycloak | 5.4 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
+| [CVE-2026-133224](https://www.cve.org/CVERecord?id=CVE-2026-133224) | 2026-11-20 | Red Hat | Red Hat Build of Keycloak | 5.4 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
 | [CVE-2026-99583](https://www.cve.org/CVERecord?id=CVE-2026-99583) | 2026-11-20 |  |  | 7.8 |  |  |
 | [CVE-2026-133430](https://www.cve.org/CVERecord?id=CVE-2026-133430) | 2026-11-19 | Red Hat | Red Hat Build of Keycloak | 5.4 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
 | [CVE-2026-132144](https://www.cve.org/CVERecord?id=CVE-2026-132144) | 2026-11-18 | misp | misp | 8.3 |  | Francois-Xavier Stellamans from the NATO Cyber Security Centre with OpenAI Daybreak support (using GPT5.6-Cyber) \| iglocska \| Claude Opus 5.5 |
