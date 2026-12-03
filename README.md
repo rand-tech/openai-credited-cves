@@ -41,7 +41,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-136451](https://www.cve.org/CVERecord?id=CVE-2026-136451) | 2026-11-25 | Red Hat | Red Hat Build of Keycloak | 6.8 |  | Red Hat would like to thank Bruno Oliveira(abstractj) in collaboration with OpenAI for reporting this issue. |
 | [CVE-2026-136227](https://www.cve.org/CVERecord?id=CVE-2026-136227) | 2026-11-24 | Mozilla | Thunderbird | 4.3 |  | Jeffrey Crowell - OpenAI Codex Security |
 | [CVE-2026-135609](https://www.cve.org/CVERecord?id=CVE-2026-135609) | 2026-11-24 | Mozilla | Firefox | 8.2 |  | OpenAI Security Research |
-| [CVE-2026-135608](https://www.cve.org/CVERecord?id=CVE-2026-135608) | 2026-11-24 | Mozilla | Firefox |  |  | OpenAI Security Research |
+| [CVE-2026-135608](https://www.cve.org/CVERecord?id=CVE-2026-135608) | 2026-11-24 | Mozilla | Firefox | 6.5 |  | OpenAI Security Research |
 | [CVE-2026-135581](https://www.cve.org/CVERecord?id=CVE-2026-135581) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | Hyeonjun Ahn, OpenAI Codex Security (kylebot) and dodoh4t |
 | [CVE-2026-135551](https://www.cve.org/CVERecord?id=CVE-2026-135551) | 2026-11-24 | Mozilla | Firefox | 8.8 |  | OpenAI Security Research |
 | [CVE-2026-135550](https://www.cve.org/CVERecord?id=CVE-2026-135550) | 2026-11-24 | Mozilla | Firefox | 7.1 |  | OpenAI Security Research |
