@@ -21,6 +21,7 @@ Usage (from the repo root):
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -66,8 +67,10 @@ def ack_names(vuln: dict) -> list[str]:
     for ack in vuln.get("Acknowledgments") or []:
         for n in ack.get("Name") or []:
             v = (n.get("Value") if isinstance(n, dict) else str(n)) or ""
-            if v.strip():
-                names.append(v.strip())
+            # MSRC names often wrap the person in <a href=...> links.
+            v = html.unescape(re.sub(r"<[^>]+>", "", v)).strip()
+            if v:
+                names.append(v)
     return names
 
 
