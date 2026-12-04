@@ -2,8 +2,9 @@ name: Audit full cvelistV5 snapshot for missed CVEs
 
 on:
   schedule:
-    # Monthly, 1st at 03:41 UTC
-    - cron: "41 3 1 * *"
+    # Daily at 03:41 UTC. Monthly let a stalled delta scanner hide misses for
+    # weeks; the full pass costs a few minutes.
+    - cron: "41 3 * * *"
   workflow_dispatch: {}
 
 # Shares the scanner's group: both write state/seen.json.
@@ -41,6 +42,30 @@ jobs:
 
       - name: Audit
         run: python .github/scripts/audit_snapshot.py "$SNAPSHOT_ZIP"
+
+      - name: Clone mainline Linux commit history (messages only)
+        # Blobless + shallow: only commit objects since 2025, ~250 MB.
+        run: |
+          git clone --quiet --filter=blob:none --no-checkout --single-branch \
+            --shallow-since=2025-01-01 https://github.com/torvalds/linux "$RUNNER_TEMP/linux"
+
+      - name: Add Linux CVEs whose fix commit credits an OpenAI researcher
+        # The Linux CNA drops credits from CVE records; the fix commit's
+        # trailers keep them. Joined exactly on the commit sha.
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python .github/scripts/scan_kernel_git.py --write \
+            --linux "$RUNNER_TEMP/linux" --cves "$SNAPSHOT_ZIP"
+          if [[ -n "$(git status --porcelain cves/)" ]]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add cves/
+            git commit -m "auto: add Linux CVEs credited in fix-commit trailers"
+            git pull --rebase origin main
+            git push
+            gh workflow run render-readme.yml --ref main
+          fi
 
       - name: Commit queued CVEs and run the scanner
         env:

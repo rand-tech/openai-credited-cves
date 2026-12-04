@@ -32,6 +32,15 @@ keywords:
   - Khai Tran
   - Kostya Kortchinsky
   - Matthew Bryant
+  - Dave Aitel
+  - Jeffrey Crowell
+  - Mikhail Sosonkin
+  - Sylvie Mayer
+  - Thomas Neil James Shadwell
+
+  # Handles OpenAI researchers use in vendor credits, e.g. Chrome's
+  # "OpenAI Codex Security (kylebot)" or a bare "Reported by kylebot".
+  - kylebot
 
 # GitHub usernames for matching against a GHSA's structured `credits[*].user.login`.
 #

@@ -232,7 +232,11 @@ def extract_summary(record: dict) -> dict:
 
     # Try to find a CVSS v3.x or v4 base score from metrics
     cvss: float | None = None
-    for metric in cna.get("metrics") or []:
+    # CNA metrics first, then ADP ones (CISA's ADP scores most records whose
+    # CNA left CVSS blank, e.g. Linux and Chrome).
+    adp_metrics = [m for a in record.get("containers", {}).get("adp") or []
+                   for m in a.get("metrics") or []]
+    for metric in (cna.get("metrics") or []) + adp_metrics:
         for key in ("cvssV4_0", "cvssV3_1", "cvssV3_0"):
             if key in metric:
                 try:
@@ -361,16 +365,24 @@ def existing_pr_for_cve(cve_id: str, repo: str) -> str | None:
     return None
 
 
-def merge_pr(pr_url: str) -> None:
-    """Merge an auto-PR right away. Best-effort: on failure the PR stays open
-    for manual review, which is still a correct outcome."""
-    result = run(["gh", "pr", "merge", pr_url, "--squash", "--delete-branch"],
-                 check=False)
-    if result.returncode != 0:
-        print(f"::warning::auto-merge failed for {pr_url}; left open for review: "
-              f"{result.stderr.strip()}", file=sys.stderr)
-    else:
-        print(f"  auto-merged {pr_url}")
+def merge_pr(pr_url: str, attempts: int = 5) -> bool:
+    """Merge an auto-PR right away. Retries the transient "Base branch was
+    modified" error, which hits whenever two auto-PRs merge back to back
+    (it left high-confidence PRs such as #237 and #315 open for weeks).
+    On a persistent failure the PR stays open for manual review."""
+    for attempt in range(attempts):
+        result = run(["gh", "pr", "merge", pr_url, "--squash", "--delete-branch"],
+                     check=False)
+        if result.returncode == 0:
+            print(f"  auto-merged {pr_url}")
+            return True
+        err = result.stderr.strip()
+        if "base branch was modified" not in err.lower() or attempt == attempts - 1:
+            break
+        time.sleep(3 * (attempt + 1))
+    print(f"::warning::auto-merge failed for {pr_url}; left open for review: {err}",
+          file=sys.stderr)
+    return False
 
 
 def render_pr_body(entry: dict, summary: dict, matches: dict[str, list[str]],
@@ -553,7 +565,12 @@ def main() -> int:
                 if cve and cve not in stubs_by_cve:
                     batch_stubs.append((cve, s))
 
-        if len(stubs_by_cve) + len(batch_stubs) > MAX_RECORDS_PER_RUN:
+        # Always take at least one batch: a single bulk batch larger than the
+        # cap (CNAs re-publish thousands of records at once) would otherwise
+        # stop the scan at the same timestamp forever. This stalled the scanner
+        # from 2026-11-19 until it was fixed.
+        if (stubs_by_cve and
+                len(stubs_by_cve) + len(batch_stubs) > MAX_RECORDS_PER_RUN):
             # Stop here. The PREVIOUS batch was the last fully processed.
             print(f"  WARNING: hit MAX_RECORDS_PER_RUN={MAX_RECORDS_PER_RUN} at "
                   f"batch fetchTime={batch.get('fetchTime')}; "

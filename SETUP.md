@@ -132,12 +132,28 @@ Entry format:
 ### Editing the keyword list
 Open `keywords.yaml` on github.com, edit, commit. The next scheduled scan uses the new list. No deploy step needed.
 
-The current list includes OpenAI, four credit phrases ("OpenAI Security Research", "Codex Security", "in collaboration with OpenAI", "in partnership with OpenAI"), and 7 researcher names. Add more whenever you discover a new researcher who should trigger the alarm.
+The current list includes OpenAI, four credit phrases ("OpenAI Security Research", "Codex Security", "in collaboration with OpenAI", "in partnership with OpenAI"), 12 researcher names, and the `kylebot` handle used in Chrome credits. Add more whenever you discover a new researcher who should trigger the alarm.
 
 Do not add the `openai.com` email domain: `scan_lore.py` treats it as a domain and would open an issue for every ordinary kernel/git patch signed off by an OpenAI engineer. Add the researcher's name instead.
 
-### Monthly snapshot audit
-`.github/workflows/audit-snapshot.yml` runs on the 1st of each month (or via **Run workflow**). It downloads the full cvelistV5 snapshot, searches every record for the keywords, and queues any match that isn't in `cves/`, `seen_cve_ids`, `pending_cve_ids` or `state/audit_baseline.json` into `pending_cve_ids`, then starts the scanner. Missed CVEs then get auto-merged or a review PR like any other hit. The baseline lists historical matches that were excluded when `cves/` was seeded; regenerate it with `AUDIT_WRITE_BASELINE=1 python .github/scripts/audit_snapshot.py <cves.zip>`.
+### Daily snapshot audit (and Linux kernel credits)
+`.github/workflows/audit-snapshot.yml` runs daily at 03:41 UTC (or via **Run workflow**). It used to run monthly, which let a stalled delta scanner hide misses for weeks; the full pass costs a few minutes. It downloads the full cvelistV5 snapshot, searches every record for the keywords, and queues any match that isn't in `cves/`, `seen_cve_ids`, `pending_cve_ids` or `state/audit_baseline.json` into `pending_cve_ids`, then starts the scanner. Missed CVEs then get auto-merged or a review PR like any other hit. The baseline lists historical matches that were excluded when `cves/` was seeded; regenerate it with `AUDIT_WRITE_BASELINE=1 python .github/scripts/audit_snapshot.py <cves.zip>`.
+
+The same workflow also runs `scan_kernel_git.py`. The Linux CNA strips credits from its CVE records, but every Linux record lists the fixing commits (`git.kernel.org/stable/c/<sha>`), including the mainline sha. The script walks a blobless, messages-only clone of `torvalds/linux` (commits since 2025), keeps commits whose trailers (`Reported-by:`, the author's own `Signed-off-by:`, `Co-developed-by:`, ...) or body credit a researcher or org phrase from `keywords.yaml`, and joins them to Linux CNA records on the exact commit sha. Reviewed-by, Acked-by and AI-assist trailers (`Assisted-by: OpenAI Codex`) never count. Matches are committed straight to `cves/`, and an empty `credit` on an already-tracked Linux entry is filled in. To run it locally:
+
+```bash
+python .github/scripts/scan_kernel_git.py --linux <linux clone> --cves <cvelistV5 dir or snapshot zip> [--write]
+```
+
+Without `--write` it only prints what it would add; `--no-nvd` skips the NVD CVSS lookup.
+
+### Vendor advisories (Chrome, Microsoft)
+Chrome and Microsoft publish CVE records with no `credits`, so the cvelistV5 scan can never see an OpenAI credit for them. `scan-cves.yml` therefore also runs:
+
+- `scan_chrome_releases.py` reads the Chrome Releases blog feed (posts matching "OpenAI" plus the newest posts) and parses each "Security Fixes and Rewards" line (`[bug] Severity CVE-...: title. Reported by ... on date`). Fixes whose "Reported by" credit matches `keywords.yaml` (or the `kylebot` / `amyb` handles) are written to `cves/`. `--max-results N` sets how many posts to read (default 50).
+- `scan_msrc.py` reads the newest monthly CVRF documents from the MSRC Security Update Guide API (no key needed) and writes every CVE whose acknowledgements match `keywords.yaml`. `--months N` sets how many monthly documents to read (default 3).
+
+Both pass `--write` in CI, write high-confidence matches directly (the credit itself names OpenAI or a listed researcher), and no-op with a warning when their source is unreachable. CVSS is filled later by `backfill_cvss.py`.
 
 ### Changing the schedule
 Edit `.github/workflows/scan-cves.yml`. The cron line is:
@@ -198,7 +214,7 @@ The renderer replaces everything between the markers with the generated table. U
 Don't — `cves.yaml` is now the source of truth. If you really need to, the migration script is in `.github/scripts/migrate_readme.py` and can be re-run, but it'll overwrite any structured edits you've made.
 
 ### "I'm getting Linux kernel CVEs missed"
-Confirmed limitation — those credits live in kernel.org's `linux-cve-announce` feed, not cvelistV5. The scanner cannot find them in the source it has. Adding a second-source ingestor is a clean extension if you want it later.
+The Linux CNA leaves credits out of cvelistV5, so the delta scanner cannot see them. `scan_kernel_git.py` (run daily by `audit-snapshot.yml`) covers this by joining fix-commit trailers to Linux CNA records on the commit sha. If a kernel CVE is still missed, check that the credited name is in `keywords.yaml` and that the CVE record references the mainline fix commit; then run the script locally (see "Daily snapshot audit") without `--write` to see what it matches.
 
 ---
 
@@ -208,8 +224,14 @@ The scanner sees only what's in the cvelistV5 record JSON. It will catch:
 - Anything where the CNA put credit info in the record (most vendors)
 - Anything mentioning OpenAI / known researchers / credit phrases in description, references, etc.
 
+Separate scanners cover sources whose CVE records carry no credits:
+- Linux kernel CVEs: `scan_kernel_git.py` (fix-commit trailers joined on the commit sha)
+- Chrome: `scan_chrome_releases.py` (Chrome Releases blog)
+- Microsoft: `scan_msrc.py` (MSRC Security Update Guide acknowledgements)
+
 It will miss:
-- Linux kernel CVEs (credit lives in upstream commits, not the CVE record)
+- Apple CVEs (credits live only in Apple's security notes on support.apple.com; add them by hand)
+- Other vendors whose credits exist only outside the CVE record
 - Vendor advisories not yet assigned a CVE
 - GHSA advisories that haven't been pushed upstream to MITRE
 
