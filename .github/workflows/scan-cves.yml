@@ -99,6 +99,26 @@ jobs:
             echo "No KEV marker changes."
           fi
 
+      - name: Scan vendor advisories whose CVE records carry no credits
+        # Chrome and Microsoft publish CVE records without `credits`; the
+        # OpenAI credit exists only in the Chrome Releases posts and the MSRC
+        # acknowledgements. Both scripts write high-confidence matches straight
+        # to cves/ and no-op (with a warning) when their source is unreachable.
+        run: |
+          python .github/scripts/scan_chrome_releases.py --write
+          python .github/scripts/scan_msrc.py --write
+
+      - name: Commit vendor-advisory additions (if any)
+        run: |
+          if [[ -n "$(git status --porcelain cves/)" ]]; then
+            git add cves/
+            git commit -m "auto: add OpenAI-credited CVEs from Chrome/MSRC advisories"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No new vendor-advisory CVEs."
+          fi
+
       - name: Backfill missing CVSS from NVD
         run: python .github/scripts/backfill_cvss.py
 

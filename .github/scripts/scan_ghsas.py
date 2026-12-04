@@ -44,9 +44,14 @@ from scan_cves import (  # noqa: E402
     USER_AGENT,
     cve_file_path,
     entry_ident,
+    extract_summary,
+    http_get_json,
     is_high_confidence,
     load_cves_yaml,
+    load_keywords,
     merge_pr,
+    record_matches,
+    record_url_for,
     run,
     save_cves_yaml,
     write_cve_entry,
@@ -377,6 +382,19 @@ _Surfaced automatically by `.github/scripts/scan_ghsas.py`._
 """
 
 
+def cve_record_credit_matches(cve_id: str) -> tuple[dict, dict] | None:
+    """(record, matches) when the cvelistV5 record for cve_id names OpenAI in
+    its credits; None otherwise or when the record can't be fetched."""
+    try:
+        record = http_get_json(record_url_for(cve_id), retries=1)
+    except RuntimeError:
+        return None
+    matches = record_matches(record, load_keywords())
+    if not any(loc == "credits" for loc in matches):
+        return None
+    return record, {"credits": matches["credits"]}
+
+
 def create_candidate_pr(repo: str, entry: dict, advisory: dict,
                         matches: dict[str, list[str]]) -> bool:
     ghsa_id = entry.get("ghsa") or "UNKNOWN"
@@ -393,6 +411,17 @@ def create_candidate_pr(repo: str, entry: dict, advisory: dict,
             if (cve_id and e.get("cve") == cve_id) or e.get("ghsa") == ghsa_id:
                 print(f"  {ghsa_id}: already tracked at PR-creation time; skipping")
                 return False
+        # A GHSA often carries no credits while the CVE record does (Django's
+        # CVE-2026-127929 credits "OpenAI" only in cvelistV5). Check the CVE
+        # record too, so such advisories are recognised and auto-merged.
+        if cve_id:
+            cve_matches = cve_record_credit_matches(cve_id)
+            if cve_matches:
+                record, rec_matches = cve_matches
+                for loc, kws in rec_matches.items():
+                    matches.setdefault(f"cve-record {loc}", []).extend(kws)
+                if not entry.get("credit"):
+                    entry["credit"] = extract_summary(record)["credit"]
         path = write_cve_entry(entry)  # one file per entry; no shared-file conflict
 
         run(["git", "add", str(path)])
@@ -405,8 +434,9 @@ def create_candidate_pr(repo: str, entry: dict, advisory: dict,
         title = (f"[candidate] {cve_id} (via {ghsa_id})" if cve_id
                  else f"[candidate] {ghsa_id} - no CVE yet")
         body = render_candidate_body(entry, advisory, matches)
-        return open_pr(branch, base_branch, title, body, repo,
-                       auto_merge=is_high_confidence(matches))
+        auto = is_high_confidence(matches) or any(
+            loc.startswith("cve-record credits") for loc in matches)
+        return open_pr(branch, base_branch, title, body, repo, auto_merge=auto)
     finally:
         reset_to_base(base_branch)
 
