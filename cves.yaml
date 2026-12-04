@@ -3,7 +3,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143292
@@ -15,7 +15,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143272
@@ -27,7 +27,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143234
@@ -39,7 +39,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143219
@@ -51,7 +51,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.3
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143218
@@ -75,7 +75,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143210
@@ -87,7 +87,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.4
   credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143205
@@ -99,7 +99,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143204
@@ -111,7 +111,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143203
@@ -119,7 +119,7 @@
   notes: null
   auto_discovered: true
 - cve: CVE-2026-143202
-  ghsa: null
+  ghsa: GHSA-43x9-2hp8-h437
   date: '2026-12-03'
   vendor: Linux
   product: Linux
@@ -129,7 +129,7 @@
     socket set by early demux, which can then outlive its RCU grace period.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143202
-  ghsa_link: null
+  ghsa_link: https://github.com/advisories/GHSA-43x9-2hp8-h437
   notes: null
   auto_discovered: true
 - cve: CVE-2026-143201
@@ -137,7 +137,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.4
   credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143201
@@ -149,7 +149,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.0
   credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143173
@@ -173,7 +173,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143161
@@ -185,7 +185,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.7
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143148
@@ -197,7 +197,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143147
@@ -209,7 +209,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143138
@@ -221,7 +221,7 @@
   date: '2026-12-03'
   vendor: Linux
   product: Linux
-  cvss: null
+  cvss: 7.8
   credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143083

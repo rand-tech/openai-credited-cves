@@ -36,25 +36,25 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
-| [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143234](https://www.cve.org/CVERecord?id=CVE-2026-143234) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143219](https://www.cve.org/CVERecord?id=CVE-2026-143219) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143218](https://www.cve.org/CVERecord?id=CVE-2026-143218) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143234](https://www.cve.org/CVERecord?id=CVE-2026-143234) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143219](https://www.cve.org/CVERecord?id=CVE-2026-143219) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143218](https://www.cve.org/CVERecord?id=CVE-2026-143218) | 2026-12-03 | Linux | Linux | 7.3 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143217](https://www.cve.org/CVERecord?id=CVE-2026-143217) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143210](https://www.cve.org/CVERecord?id=CVE-2026-143210) | 2026-12-03 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143205](https://www.cve.org/CVERecord?id=CVE-2026-143205) | 2026-12-03 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143204](https://www.cve.org/CVERecord?id=CVE-2026-143204) | 2026-12-03 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143203](https://www.cve.org/CVERecord?id=CVE-2026-143203) | 2026-12-03 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143210](https://www.cve.org/CVERecord?id=CVE-2026-143210) | 2026-12-03 | Linux | Linux | 7.8 |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143205](https://www.cve.org/CVERecord?id=CVE-2026-143205) | 2026-12-03 | Linux | Linux | 7.4 |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143204](https://www.cve.org/CVERecord?id=CVE-2026-143204) | 2026-12-03 | Linux | Linux | 7.8 |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143203](https://www.cve.org/CVERecord?id=CVE-2026-143203) | 2026-12-03 | Linux | Linux | 7.8 |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143202](https://www.cve.org/CVERecord?id=CVE-2026-143202) | 2026-12-03 | Linux | Linux |  |  | Kyle Zeng reported that such a packet can reach XFRM input still holding the prefetched, non refcounted, socket set by early demux, which can then outlive its RCU grace period. |
-| [CVE-2026-143201](https://www.cve.org/CVERecord?id=CVE-2026-143201) | 2026-12-03 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143173](https://www.cve.org/CVERecord?id=CVE-2026-143173) | 2026-12-03 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143201](https://www.cve.org/CVERecord?id=CVE-2026-143201) | 2026-12-03 | Linux | Linux | 7.4 |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143173](https://www.cve.org/CVERecord?id=CVE-2026-143173) | 2026-12-03 | Linux | Linux | 7.0 |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143164](https://www.cve.org/CVERecord?id=CVE-2026-143164) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143161](https://www.cve.org/CVERecord?id=CVE-2026-143161) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143148](https://www.cve.org/CVERecord?id=CVE-2026-143148) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143147](https://www.cve.org/CVERecord?id=CVE-2026-143147) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143138](https://www.cve.org/CVERecord?id=CVE-2026-143138) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
-| [CVE-2026-143083](https://www.cve.org/CVERecord?id=CVE-2026-143083) | 2026-12-03 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143161](https://www.cve.org/CVERecord?id=CVE-2026-143161) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143148](https://www.cve.org/CVERecord?id=CVE-2026-143148) | 2026-12-03 | Linux | Linux | 7.7 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143147](https://www.cve.org/CVERecord?id=CVE-2026-143147) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143138](https://www.cve.org/CVERecord?id=CVE-2026-143138) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-143083](https://www.cve.org/CVERecord?id=CVE-2026-143083) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-142136](https://www.cve.org/CVERecord?id=CVE-2026-142136) | 2026-12-02 | Red Hat | Red Hat Build of Keycloak | 8.1 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
 | [CVE-2026-127929](https://www.cve.org/CVERecord?id=CVE-2026-127929) | 2026-12-02 | djangoproject | Django | 2.7 |  | OpenAI \| Jacob Walls \| Sarah Boyce \| Jacob Walls |
 | [CVE-2026-141905](https://www.cve.org/CVERecord?id=CVE-2026-141905) | Reserved | Google | Chrome |  |  | OpenAI Codex Security (kylebot) Medium: Concurrent execution using shared resource with improper synchronization in V8 (crbug 581561328; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html) |
