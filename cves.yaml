@@ -1,3 +1,696 @@
+- cve: CVE-2026-143292
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143292
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143272
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143272
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143234
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143234
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143219
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143219
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143218
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143218
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143217
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143217
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143210
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143210
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143205
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143205
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143204
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143204
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143203
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143203
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143202
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: >-
+    Kyle Zeng reported that such a packet can reach XFRM input still holding the prefetched, non refcounted,
+    socket set by early demux, which can then outlive its RCU grace period.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143202
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143201
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143201
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143173
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143173
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143164
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143164
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143161
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143161
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143148
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143148
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143147
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143147
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143138
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143138
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143083
+  ghsa: null
+  date: '2026-12-03'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143083
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-142136
+  ghsa: null
+  date: '2026-12-02'
+  vendor: Red Hat
+  product: Red Hat Build of Keycloak
+  cvss: 8.1
+  credit: >-
+    Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting
+    this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-142136
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-127929
+  ghsa: null
+  date: '2026-12-02'
+  vendor: djangoproject
+  product: Django
+  cvss: 2.7
+  credit: OpenAI | Jacob Walls | Sarah Boyce | Jacob Walls
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-127929
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-141905
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141905
+  ghsa_link: null
+  notes: >-
+    Medium: Concurrent execution using shared resource with improper synchronization in V8 (crbug 581561328;
+    https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141895
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141895
+  ghsa_link: null
+  notes: >-
+    High: Code injection in V8 (crbug 581561827; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141886
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141886
+  ghsa_link: null
+  notes: >-
+    Medium: Type confusion in V8 (crbug 582801359; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141876
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141876
+  ghsa_link: null
+  notes: >-
+    Medium: Type confusion in V8 (crbug 581085117; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141867
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141867
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in Turbolev (crbug 587040688; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141865
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141865
+  ghsa_link: null
+  notes: >-
+    Medium: Out of bounds write in V8 (crbug 582140839; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141852
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141852
+  ghsa_link: null
+  notes: >-
+    Medium: Integer overflow in V8 (crbug 582863246; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141850
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141850
+  ghsa_link: null
+  notes: >-
+    High: Use after free in V8 (crbug 590127500; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141846
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141846
+  ghsa_link: null
+  notes: >-
+    Medium: Use after free in V8 (crbug 581678461; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141828
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141828
+  ghsa_link: null
+  notes: >-
+    Medium: Out of bounds read in V8 (crbug 581676353; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141821
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141821
+  ghsa_link: null
+  notes: >-
+    Medium: Race condition in V8 (crbug 581436208; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141812
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141812
+  ghsa_link: null
+  notes: >-
+    Medium: Use after free in V8 (crbug 582143775; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141798
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141798
+  ghsa_link: null
+  notes: >-
+    High: Buffer overflow in V8 (crbug 585624832; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141795
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141795
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 585624828; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141793
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141793
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 585624825; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141792
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141792
+  ghsa_link: null
+  notes: >-
+    High: Out of bounds read in V8 (crbug 585624824; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141791
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141791
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 585624823; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141789
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141789
+  ghsa_link: null
+  notes: >-
+    High: Out of bounds write in V8 (crbug 585624821; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141768
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141768
+  ghsa_link: null
+  notes: >-
+    Medium: Use after free in V8 (crbug 581560002; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141767
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141767
+  ghsa_link: null
+  notes: >-
+    Medium: Out of bounds write in V8 (crbug 581085888; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141764
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141764
+  ghsa_link: null
+  notes: >-
+    Critical: Out of bounds read in Blink (crbug 589817014; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141748
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141748
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 585614985; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141735
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141735
+  ghsa_link: null
+  notes: >-
+    Medium: Use after free in V8 (crbug 582865524; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141732
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141732
+  ghsa_link: null
+  notes: >-
+    High: Use after free in Skia (crbug 574044271; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141730
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141730
+  ghsa_link: null
+  notes: >-
+    Medium: Race condition in V8 (crbug 581561962; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141697
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141697
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 585625644; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141695
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141695
+  ghsa_link: null
+  notes: >-
+    High: Out of bounds read in V8 (crbug 585625642; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-141693
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: reserved
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-141693
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 585625640; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-115423
+  ghsa: null
+  date: '2026-12-01'
+  vendor: Red Hat
+  product: Red Hat Enterprise Linux 10
+  cvss: 6.5
+  credit: Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115423
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-139610
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: 7.0
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-139610
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-139100
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-139100
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-139098
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-139098
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-139096
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-139096
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-139017
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-139017
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-115422
   ghsa: null
   date: '2026-11-30'
@@ -7,6 +700,54 @@
   credit: Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-115422
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-100026
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: 8.1
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-100026
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99915
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99915
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99835
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99835
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99834
+  ghsa: null
+  date: '2026-11-30'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99834
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -206,6 +947,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-135525
+  ghsa: null
+  date: '2026-11-24'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 9.6
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-135525
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-135524
   ghsa: null
   date: '2026-11-24'
@@ -352,16 +1105,126 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-99804
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99804
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99798
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99798
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99762
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99762
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99709
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99709
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99707
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99707
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99706
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99706
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99688
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99688
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99603
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99603
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-99583
   ghsa: GHSA-pgrx-5j3p-phxc
   date: '2026-11-20'
-  vendor: ''
-  product: ''
+  vendor: Linux
+  product: Linux
   cvss: 7.8
-  credit: ''
+  credit: >-
+    Bug found and triaged by OpenAI Security Research and validated by Trail of Bits.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99583
   ghsa_link: https://github.com/advisories/GHSA-pgrx-5j3p-phxc
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99580
+  ghsa: null
+  date: '2026-11-20'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: >-
+    Reported-by: Kyle Zeng <kylebot@openai.com> | Tested-by: Kyle Zeng <kylebot@openai.com>
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99580
+  ghsa_link: null
   notes: null
   auto_discovered: true
 - cve: CVE-2026-133430
@@ -375,6 +1238,42 @@
     this issue.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133430
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99463
+  ghsa: null
+  date: '2026-11-19'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99463
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99460
+  ghsa: null
+  date: '2026-11-19'
+  vendor: Linux
+  product: Linux
+  cvss: 8.1
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99460
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99457
+  ghsa: null
+  date: '2026-11-19'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99457
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -421,6 +1320,45 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-6460
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-126916
+  ghsa: null
+  date: '2026-11-11'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126916
+  ghsa_link: null
+  notes: >-
+    High: Integer overflow in V8 (crbug 574025697; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01744469280.html)
+  auto_discovered: true
+- cve: CVE-2026-126888
+  ghsa: null
+  date: '2026-11-11'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126888
+  ghsa_link: null
+  notes: >-
+    High: Buffer overflow in Turbolev (crbug 577461556; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01744469280.html)
+  auto_discovered: true
+- cve: CVE-2026-126874
+  ghsa: null
+  date: '2026-11-11'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126874
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 576439987; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01744469280.html)
   auto_discovered: true
 - cve: CVE-2026-123829
   ghsa: null
@@ -563,6 +1501,18 @@
   credit: OpenAI Codex Security (kylebot)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-124895
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-124894
+  ghsa: null
+  date: '2026-11-10'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-124894
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -837,6 +1787,134 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-121166
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121166
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in PDFium (crbug 566111382; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-121127
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: kylebot
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121127
+  ghsa_link: null
+  notes: >-
+    High: Use after free in WebAudio (crbug 573836121; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-121092
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121092
+  ghsa_link: null
+  notes: >-
+    Low: Uncontrolled recursion in SVG (crbug 565674533; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-121082
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121082
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 567222737; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-121068
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121068
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 577327383; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-121057
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121057
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 574038247; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-121048
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121048
+  ghsa_link: null
+  notes: >-
+    Medium: Race condition in V8 (crbug 567169222; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-121047
+  ghsa: null
+  date: '2026-11-03'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-121047
+  ghsa_link: null
+  notes: >-
+    High: Buffer overflow in Media (crbug 566251701; https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html)
+  auto_discovered: true
+- cve: CVE-2026-99236
+  ghsa: null
+  date: '2026-11-02'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99236
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99223
+  ghsa: null
+  date: '2026-11-02'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99223
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-112375
   ghsa: null
   date: '2026-10-28'
@@ -851,6 +1929,106 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112375
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-99211
+  ghsa: null
+  date: '2026-10-28'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99211
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99203
+  ghsa: null
+  date: '2026-10-28'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99203
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99201
+  ghsa: null
+  date: '2026-10-28'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99201
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-99175
+  ghsa: null
+  date: '2026-10-28'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-99175
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-118350
+  ghsa: null
+  date: '2026-10-27'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118350
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in Turbolev (crbug 567129324; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)
+  auto_discovered: true
+- cve: CVE-2026-118345
+  ghsa: null
+  date: '2026-10-27'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118345
+  ghsa_link: null
+  notes: >-
+    High: Buffer overflow in PDFium (crbug 574061024; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)
+  auto_discovered: true
+- cve: CVE-2026-118334
+  ghsa: null
+  date: '2026-10-27'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118334
+  ghsa_link: null
+  notes: >-
+    High: Use after free in ImageCapture (crbug 574027204; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)
+  auto_discovered: true
+- cve: CVE-2026-118313
+  ghsa: null
+  date: '2026-10-27'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-118313
+  ghsa_link: null
+  notes: >-
+    High: Out of bounds write in Video (crbug 574032795; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_0562499947.html)
   auto_discovered: true
 - cve: CVE-2026-118017
   ghsa: null
@@ -1344,6 +2522,68 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-113903
+  ghsa: null
+  date: '2026-10-26'
+  vendor: Apple
+  product: Safari
+  cvss: 6.5
+  credit: >-
+    Eddy Tsalolikhin, OpenAI Codex Security - Amy Burnett, Lily Cohl (@GenericCoding)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113903
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/149230)
+  auto_discovered: true
+- cve: CVE-2026-112698
+  ghsa: null
+  date: '2026-10-26'
+  vendor: Apple
+  product: iOS and iPadOS
+  cvss: 5.5
+  credit: >-
+    Billy Jheng Bing Jhong and Pan Zhenpeng (@Peterpan0927) of STAR Labs SG Pte. Ltd., OpenAI
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112698
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/149230)
+  auto_discovered: true
+- cve: CVE-2026-112697
+  ghsa: null
+  date: '2026-10-26'
+  vendor: Apple
+  product: Safari
+  cvss: 8.8
+  credit: OpenAI Codex Security - Amy Burnett, 은태 장
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112697
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/149230)
+  auto_discovered: true
+- cve: CVE-2026-112659
+  ghsa: null
+  date: '2026-10-26'
+  vendor: Apple
+  product: Safari
+  cvss: 8.8
+  credit: OpenAI Codex Security - Amy Burnett, Chris Rohlf with Anthropic Research
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112659
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/149230)
+  auto_discovered: true
+- cve: CVE-2026-112637
+  ghsa: null
+  date: '2026-10-26'
+  vendor: Apple
+  product: Safari
+  cvss: 8.8
+  credit: OpenAI Codex Security - Amy Burnett, Chris Rohlf with Anthropic Research, 은태 장
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-112637
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/149230)
+  auto_discovered: true
 - cve: CVE-2026-111497
   ghsa: null
   date: '2026-10-22'
@@ -1399,6 +2639,82 @@
     who independently discovered and responsibly reported the issue to ISC.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-94300
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-113338
+  ghsa: null
+  date: '2026-10-20'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113338
+  ghsa_link: null
+  notes: >-
+    High: Use after free in Turbolev (crbug 567175125; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html)
+  auto_discovered: true
+- cve: CVE-2026-113303
+  ghsa: null
+  date: '2026-10-20'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113303
+  ghsa_link: null
+  notes: >-
+    Critical: Use after free in WebRTC (crbug 574041825; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html)
+  auto_discovered: true
+- cve: CVE-2026-113044
+  ghsa: null
+  date: '2026-10-20'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113044
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 559266116; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html)
+  auto_discovered: true
+- cve: CVE-2026-113030
+  ghsa: null
+  date: '2026-10-20'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-113030
+  ghsa_link: null
+  notes: >-
+    Medium: Use of uninitialized variable in V8 (crbug 561660149; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html)
+  auto_discovered: true
+- cve: CVE-2026-86962
+  ghsa: null
+  date: '2026-10-20'
+  vendor: Apple
+  product: iOS and iPadOS
+  cvss: 5.5
+  credit: OpenAI, Hüseyin Kabasakal @HuseyinK01
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-86962
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/149034)
+  auto_discovered: true
+- cve: CVE-2026-98742
+  ghsa: null
+  date: '2026-10-18'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-98742
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -1549,6 +2865,44 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-106257
+  ghsa: null
+  date: '2026-10-06'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-106257
+  ghsa_link: null
+  notes: >-
+    High: Use after free in HTML (crbug 565674529; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_086471744.html)
+  auto_discovered: true
+- cve: CVE-2026-106240
+  ghsa: null
+  date: '2026-10-06'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-106240
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 567177599; https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_086471744.html)
+  auto_discovered: true
+- cve: CVE-2026-98370
+  ghsa: null
+  date: '2026-10-06'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-98370
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-77185
   ghsa: null
   date: '2026-09-30'
@@ -1560,6 +2914,45 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-77185
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-102328
+  ghsa: null
+  date: '2026-09-29'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-102328
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 560536732; https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_01807488085.html)
+  auto_discovered: true
+- cve: CVE-2026-102326
+  ghsa: null
+  date: '2026-09-29'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-102326
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 560233248; https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_01807488085.html)
+  auto_discovered: true
+- cve: CVE-2026-102323
+  ghsa: null
+  date: '2026-09-29'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-102323
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 559266114; https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_01807488085.html)
   auto_discovered: true
 - cve: CVE-2026-100793
   ghsa: null
@@ -1582,6 +2975,30 @@
   credit: Amy Burnett of OpenAI
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-100792
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-98078
+  ghsa: null
+  date: '2026-09-25'
+  vendor: Linux
+  product: Linux
+  cvss: 4.4
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-98078
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-97596
+  ghsa: null
+  date: '2026-09-25'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-97596
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -1613,6 +3030,32 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-95306
+  ghsa: null
+  date: '2026-09-22'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-95306
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 560536735; https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_0856730748.html)
+  auto_discovered: true
+- cve: CVE-2026-95304
+  ghsa: null
+  date: '2026-09-22'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-95304
+  ghsa_link: null
+  notes: >-
+    High: Out of bounds write in V8 (crbug 560536731; https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_0856730748.html)
+  auto_discovered: true
 - cve: CVE-2026-94001
   ghsa: null
   date: '2026-09-19'
@@ -1624,6 +3067,18 @@
     this issue.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-94001
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-93095
+  ghsa: null
+  date: '2026-09-17'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-93095
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -1667,6 +3122,57 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-87639
+  ghsa: null
+  date: '2026-09-08'
+  vendor: Google
+  product: Chrome
+  cvss: 8.3
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-87639
+  ghsa_link: null
+  notes: >-
+    High: Use after free in WebPackaging (crbug 544415098; https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_0808145027.html)
+  auto_discovered: true
+- cve: CVE-2026-81376
+  ghsa: null
+  date: '2026-09-08'
+  vendor: Microsoft
+  product: Visual Studio Code
+  cvss: 9.6
+  credit: >-
+    陳宥升 (CheN..) | Jebeen Lee | Thomas Neil James Shadwell (zemnmez) with OpenAI | Oran with Palo Alto
+    Networks | Tarek Nakkouch | ko41a
+  status: published
+  cve_link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81376
+  ghsa_link: null
+  notes: Credit from MSRC Security Update Guide acknowledgments
+  auto_discovered: true
+- cve: CVE-2026-70334
+  ghsa: null
+  date: '2026-09-08'
+  vendor: Microsoft
+  product: Visual Studio Code
+  cvss: 7.8
+  credit: Khai Tran with OpenAI | Rubin Ownz | Luat Nguyen with CyberJutsu Academy
+  status: published
+  cve_link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70334
+  ghsa_link: null
+  notes: Credit from MSRC Security Update Guide acknowledgments
+  auto_discovered: true
+- cve: CVE-2026-69325
+  ghsa: null
+  date: '2026-09-08'
+  vendor: Microsoft
+  product: Microsoft JScript
+  cvss: 8.1
+  credit: Hung Nguyen (mov) of Calif.io in collaboration with OpenAI Codex Security
+  status: published
+  cve_link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69325
+  ghsa_link: null
+  notes: Credit from MSRC Security Update Guide acknowledgments
+  auto_discovered: true
 - cve: CVE-2026-18922
   ghsa: null
   date: '2026-09-07'
@@ -1677,6 +3183,91 @@
     Red Hat would like to thank Chris Jarrett-Davies (OpenAI Security Research) for reporting this issue.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-18922
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-80841
+  ghsa: null
+  date: '2026-09-04'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-80841
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-80840
+  ghsa: null
+  date: '2026-09-04'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-80840
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-80839
+  ghsa: null
+  date: '2026-09-04'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-80839
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-80838
+  ghsa: null
+  date: '2026-09-04'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-80838
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-80778
+  ghsa: null
+  date: '2026-09-04'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-80778
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-80521
+  ghsa: null
+  date: '2026-08-26'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: >-
+    Kyle Zeng reported that GC could free a dead SCC partially. | Reported-by: Kyle Zeng <kylebot@openai.com>
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-80521
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-74753
+  ghsa: null
+  date: '2026-08-26'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-74753
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -1728,6 +3319,18 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-74669
+  ghsa: null
+  date: '2026-08-22'
+  vendor: Linux
+  product: Linux
+  cvss: 9.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-74669
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-74630
   ghsa: null
   date: '2026-08-22'
@@ -1763,6 +3366,19 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-49427
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-76045
+  ghsa: null
+  date: '2026-08-18'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-76045
+  ghsa_link: null
+  notes: >-
+    High: Use after free in WebGL (crbug 543082390; https://chromereleases.googleblog.com/2026/08/stable-channel-update-for-desktop_0826575033.html)
   auto_discovered: true
 - cve: CVE-2026-74984
   ghsa: null
@@ -1835,6 +3451,55 @@
     this issue.
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-19608
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-74339
+  ghsa: null
+  date: '2026-08-15'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-74339
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-74290
+  ghsa: null
+  date: '2026-08-15'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: >-
+    Reported-by: Kyle Zeng <kylebot@openai.com> | Tested-by: Kyle Zeng <kylebot@openai.com>
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-74290
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-72408
+  ghsa: null
+  date: '2026-08-15'
+  vendor: Linux
+  product: Linux
+  cvss: 10.0
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-72408
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-72164
+  ghsa: null
+  date: '2026-08-15'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-72164
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -2153,6 +3818,55 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-69320
+  ghsa: null
+  date: '2026-08-11'
+  vendor: Microsoft
+  product: Visual Studio Code
+  cvss: 8.8
+  credit: Thomas Neil James Shadwell (zemnmez) with OpenAI
+  status: published
+  cve_link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69320
+  ghsa_link: null
+  notes: Credit from MSRC Security Update Guide acknowledgments
+  auto_discovered: true
+- cve: CVE-2026-54981
+  ghsa: null
+  date: '2026-08-11'
+  vendor: Microsoft
+  product: Visual Studio Code Python Extension
+  cvss: 7.8
+  credit: Thomas Neil James Shadwell (zemnmez) with OpenAI
+  status: published
+  cve_link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-54981
+  ghsa_link: null
+  notes: Credit from MSRC Security Update Guide acknowledgments
+  auto_discovered: true
+- cve: CVE-2026-68123
+  ghsa: null
+  date: '2026-08-10'
+  vendor: Linux
+  product: Linux
+  cvss: 9.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-68123
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-19162
+  ghsa: null
+  date: '2026-08-06'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-19162
+  ghsa_link: null
+  notes: >-
+    High: Out of bounds write in V8 (crbug 536271629; https://chromereleases.googleblog.com/2026/08/stable-channel-update-for-desktop_01193673229.html)
+  auto_discovered: true
 - cve: CVE-2026-16443
   ghsa: null
   date: '2026-08-05'
@@ -2392,6 +4106,19 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-82072
+  ghsa: null
+  date: '2026-07-29'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-82072
+  ghsa_link: null
+  notes: >-
+    Medium: Out of bounds read in V8 (crbug 534416978; https://chromereleases.googleblog.com/2026/07/stable-channel-update-for-desktop_0887107924.html)
+  auto_discovered: true
 - cve: CVE-2026-18207
   ghsa: null
   date: '2026-07-29'
@@ -2419,6 +4146,19 @@
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-18201
   ghsa_link: null
   notes: null
+  auto_discovered: true
+- cve: CVE-2026-17658
+  ghsa: null
+  date: '2026-07-29'
+  vendor: Google
+  product: Chrome
+  cvss: 8.8
+  credit: Duc Nguyen of Calif.io in collaboration with OpenAI Codex Security
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-17658
+  ghsa_link: null
+  notes: >-
+    High: Use after free in V8 (crbug 523030583; https://chromereleases.googleblog.com/2026/07/stable-channel-update-for-desktop_0887107924.html)
   auto_discovered: true
 - cve: CVE-2026-66018
   ghsa: null
@@ -2721,6 +4461,118 @@
   credit: Filipe Casal of Trail of Bits in collaboration with OpenAI | Stefan Eissing
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-11564
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-43745
+  ghsa: null
+  date: '2026-06-29'
+  vendor: Apple
+  product: Safari
+  cvss: 6.5
+  credit: OpenAI Codex Security - Amy Burnett, Khai Tran
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-43745
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/128070)
+  auto_discovered: true
+- cve: CVE-2026-43707
+  ghsa: null
+  date: '2026-06-29'
+  vendor: Apple
+  product: Safari
+  cvss: 6.5
+  credit: >-
+    stratan (@5tratan) of Almamater Technologies, OpenAI Codex Security - Amy Burnett
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-43707
+  ghsa_link: null
+  notes: Credit from Apple security notes (https://support.apple.com/en-us/128070)
+  auto_discovered: true
+- cve: CVE-2026-53264
+  ghsa: null
+  date: '2026-06-25'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: >-
+    Reported-by: Kyle Zeng <kylebot@openai.com> | Tested-by: Kyle Zeng <kylebot@openai.com>
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53264
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-53241
+  ghsa: null
+  date: '2026-06-25'
+  vendor: Linux
+  product: Linux
+  cvss: 5.5
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53241
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-53228
+  ghsa: null
+  date: '2026-06-25'
+  vendor: Linux
+  product: Linux
+  cvss: 9.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53228
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-53223
+  ghsa: null
+  date: '2026-06-25'
+  vendor: Linux
+  product: Linux
+  cvss: 7.1
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53223
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-53219
+  ghsa: null
+  date: '2026-06-25'
+  vendor: Linux
+  product: Linux
+  cvss: 5.5
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53219
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-53193
+  ghsa: null
+  date: '2026-06-25'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: >-
+    Reported-by: Kyle Zeng <kylebot@openai.com> | Tested-by: Kyle Zeng <kylebot@openai.com>
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53193
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-53192
+  ghsa: null
+  date: '2026-06-25'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: >-
+    Reported-by: Kyle Zeng <kylebot@openai.com> | Tested-by: Kyle Zeng <kylebot@openai.com>
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-53192
   ghsa_link: null
   notes: null
   auto_discovered: true
