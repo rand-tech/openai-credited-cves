@@ -1,3 +1,15 @@
+- cve: CVE-2026-145366
+  ghsa: GHSA-jjv7-h974-mjch
+  date: '2026-12-04'
+  vendor: istio.io
+  product: istio
+  cvss: 8.2
+  credit: ''
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-145366
+  ghsa_link: https://github.com/advisories/GHSA-jjv7-h974-mjch
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-143292
   ghsa: null
   date: '2026-12-03'

@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 375**
+**CURRENT CVE COUNT: 376**
 
 ## Distributions
 
@@ -36,6 +36,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-145366](https://www.cve.org/CVERecord?id=CVE-2026-145366) | 2026-12-04 | istio.io | istio | 8.2 |  |  |
 | [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143234](https://www.cve.org/CVERecord?id=CVE-2026-143234) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
