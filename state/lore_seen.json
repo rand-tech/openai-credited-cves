@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261206",
+  "last_run_date": "20261207",
   "opened_finding_keys": [
     "+ mm-fix-address-wraparound-when-scanning-large-folio-ptes.patch added to mm-hotfixes-unstable branch",
     "+ mm-khugepaged-flush-deferred-unmaps-before-dropping-a-failed-folio.patch added to mm-hotfixes-unstable branch",
@@ -108,6 +108,7 @@
     "xfrm: serialize sa activation with state deletion"
   ],
   "seen_message_ids": [
+    "https://lore.kernel.org/all/02d2d545-7acd-447d-bd2d-3182d43bc77b@linux.dev",
     "https://lore.kernel.org/all/042c2846-c70b-415e-a3a5-0e69485d5c0b@kernel.org",
     "https://lore.kernel.org/all/0cc60b43-eae3-4264-87a2-1026490177e3@kernel.org",
     "https://lore.kernel.org/all/0d2f9386-fe3f-4714-8204-9d6c710ac09d@linux.dev",
@@ -130,6 +131,7 @@
     "https://lore.kernel.org/all/179434020493.26472.7236408102827538052.git-patchwork-notify@kernel.org",
     "https://lore.kernel.org/all/179438880431.814450.7452118974410716503.git-patchwork-notify@kernel.org",
     "https://lore.kernel.org/all/179553117713.3135.14906437423367847166@kernel.org",
+    "https://lore.kernel.org/all/1860F856-F780-478E-8BEF-D1B3C4058A1C@nvidia.com",
     "https://lore.kernel.org/all/1d850e66-2c8b-4912-829c-ab620de833e5@kernel.org",
     "https://lore.kernel.org/all/2026100301-daybed-eldercare-3d6d@gregkh",
     "https://lore.kernel.org/all/2026100307-liability-pranker-6a12@gregkh",
@@ -828,6 +830,8 @@
     "https://lore.kernel.org/all/2026120639-untidy-stroller-7e1a@gregkh",
     "https://lore.kernel.org/all/2026120647-unweave-antennae-dacb@gregkh",
     "https://lore.kernel.org/all/2026120653-flavorful-silt-4e8d@gregkh",
+    "https://lore.kernel.org/all/20261207082740.2588686-1-anup.patel@oss.qualcomm.com",
+    "https://lore.kernel.org/all/20261207121017.2781650-1-anup.patel@oss.qualcomm.com",
     "https://lore.kernel.org/all/24287f78-a962-470f-99eb-2624d8ac3bad@linux.dev",
     "https://lore.kernel.org/all/24b80e47c623063ee9d717ff051a746b9d226a86.camel@kernel.org",
     "https://lore.kernel.org/all/2d8bd17f-3d1d-452c-8e81-716ca18a72ca@linux.dev",
@@ -856,6 +860,7 @@
     "https://lore.kernel.org/all/8db35dc0-eb06-42e4-90f9-534522e810e1@kernel.org",
     "https://lore.kernel.org/all/9a29aa0d-81ca-4406-83bf-ccbe55d0b2fa@ovn.org",
     "https://lore.kernel.org/all/9add8400-66c1-47e9-b5af-7a4081ebf3c4@kernel.org",
+    "https://lore.kernel.org/all/B6DC246E-E385-4B15-9B37-EAF6DFFCA5D3@nvidia.com",
     "https://lore.kernel.org/all/CAADnVQJ=nsuU6GTJFG8VnF1drWW9pQOy9=fB3UhUyRYAOUmGuQ@mail.gmail.com",
     "https://lore.kernel.org/all/CACQ4AcjM=eQkaFBupHqGZD7v0Ah3D+y1x3W7Lbssbmr=9Ft2tg@mail.gmail.com",
     "https://lore.kernel.org/all/CAC_etQGXyhHe4vowrM4wLmhid56JcdsQZXdM+SFM-ZMnmG9wwg@mail.gmail.com",
@@ -972,6 +977,7 @@
     "https://lore.kernel.org/all/f7ta4nvjl2x.fsf@aconole-thinkpadt14gen4.rmtusnh.csb",
     "https://lore.kernel.org/all/f831dbca-286b-4b33-9f37-69bc9388a026@paragon-software.com",
     "https://lore.kernel.org/all/fb549f87-c6ca-43e2-be19-ef0bfbc5e085@linux.alibaba.com",
+    "https://lore.kernel.org/all/gmail-patch-mxcgq4lc.y6dfpf5e8nx5@linux-foundation.org",
     "https://lore.kernel.org/all/sashiko-outbox-162494@kernel.org",
     "https://lore.kernel.org/all/sashiko-outbox-162495@kernel.org",
     "https://lore.kernel.org/all/sashiko-outbox-162499@kernel.org",
@@ -985,6 +991,8 @@
     "https://lore.kernel.org/all/sashiko-outbox-250498@kernel.org",
     "https://lore.kernel.org/all/sashiko-outbox-251075@kernel.org",
     "https://lore.kernel.org/all/sashiko-outbox-252460@kernel.org",
+    "https://lore.kernel.org/all/sashiko-outbox-253633@kernel.org",
+    "https://lore.kernel.org/all/sashiko-outbox-254046@kernel.org",
     "https://lore.kernel.org/all/undine-1792796757155612044-8d9146e334f59909@undined.local",
     "https://lore.kernel.org/all/willemdebruijn.kernel.139c2c63190ce@gmail.com",
     "https://lore.kernel.org/all/willemdebruijn.kernel.207a67bdeedc5@gmail.com",
