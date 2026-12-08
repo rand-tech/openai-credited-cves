@@ -3344,7 +3344,7 @@
   notes: null
   auto_discovered: true
 - cve: CVE-2026-74630
-  ghsa: null
+  ghsa: GHSA-6g8v-5hwp-cmr2
   date: '2026-08-22'
   vendor: Linux
   product: Linux
@@ -3352,7 +3352,7 @@
   credit: Bug found and triaged by OpenAI Security Research and validated by Trail of Bits
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-74630
-  ghsa_link: null
+  ghsa_link: https://github.com/advisories/GHSA-6g8v-5hwp-cmr2
   notes: null
   auto_discovered: true
 - cve: CVE-2026-49428
