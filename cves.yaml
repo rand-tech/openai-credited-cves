@@ -3,7 +3,7 @@
   date: '2026-12-08'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-148115
@@ -16,7 +16,7 @@
   date: '2026-12-08'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (kylebot)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-148048
@@ -29,7 +29,7 @@
   date: '2026-12-08'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (kylebot)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-148033
@@ -42,7 +42,7 @@
   date: '2026-12-08'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147984
