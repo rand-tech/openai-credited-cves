@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 376**
+**CURRENT CVE COUNT: 380**
 
 ## Distributions
 
@@ -36,6 +36,10 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-148115](https://www.cve.org/CVERecord?id=CVE-2026-148115) | 2026-12-08 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Buffer overflow in Turbolev (crbug 587040689; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
+| [CVE-2026-148048](https://www.cve.org/CVERecord?id=CVE-2026-148048) | 2026-12-08 | Google | Chrome |  |  | OpenAI Codex Security (kylebot) High: Use after free in WebRTC (crbug 574066210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
+| [CVE-2026-148033](https://www.cve.org/CVERecord?id=CVE-2026-148033) | 2026-12-08 | Google | Chrome |  |  | OpenAI Codex Security (kylebot) High: Type confusion in V8 (crbug 576441685; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
+| [CVE-2026-147984](https://www.cve.org/CVERecord?id=CVE-2026-147984) | 2026-12-08 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Out of bounds read in CSS (crbug 590287812; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
 | [CVE-2026-145366](https://www.cve.org/CVERecord?id=CVE-2026-145366) | 2026-12-04 | istio.io | istio | 8.2 |  |  |
 | [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
