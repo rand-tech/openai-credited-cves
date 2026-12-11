@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261210",
+  "last_run_date": "20261211",
   "opened_finding_keys": [
     "+ mm-fix-address-wraparound-when-scanning-large-folio-ptes.patch added to mm-hotfixes-unstable branch",
     "+ mm-khugepaged-flush-deferred-unmaps-before-dropping-a-failed-folio.patch added to mm-hotfixes-unstable branch",
@@ -76,6 +76,7 @@
     "netfilter: nf_reject: initialize ipcb at inet ingress",
     "netfilter: nft_ct: validate timeout object protocol",
     "netlink: avoid hashing the network namespace pointer",
+    "netlink: reset skb headers before unicast and",
     "netlink: reset skb headers before unicast and multicast filtering",
     "perf/core: check kernel access for text poke and ksymbol events",
     "pipe: preserve existing fasync readers on writer setup failure",
@@ -877,6 +878,11 @@
     "https://lore.kernel.org/all/20261210134035.765869130@linuxfoundation.org",
     "https://lore.kernel.org/all/20261210134036.266088209@linuxfoundation.org",
     "https://lore.kernel.org/all/20261210134037.108489391@linuxfoundation.org",
+    "https://lore.kernel.org/all/20261211-netlink-filter-61-v1-1-fa758a05c754@certik.com",
+    "https://lore.kernel.org/all/20261211105151.464985274@linuxfoundation.org",
+    "https://lore.kernel.org/all/20261211105158.476393655@linuxfoundation.org",
+    "https://lore.kernel.org/all/20261211105209.181041834@linuxfoundation.org",
+    "https://lore.kernel.org/all/20261211105211.123655142@linuxfoundation.org",
     "https://lore.kernel.org/all/24287f78-a962-470f-99eb-2624d8ac3bad@linux.dev",
     "https://lore.kernel.org/all/24b80e47c623063ee9d717ff051a746b9d226a86.camel@kernel.org",
     "https://lore.kernel.org/all/2d8bd17f-3d1d-452c-8e81-716ca18a72ca@linux.dev",
