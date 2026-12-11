@@ -50,6 +50,33 @@
   notes: >-
     High: Out of bounds read in CSS (crbug 590287812; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html)
   auto_discovered: true
+- cve: CVE-2026-147321
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: >-
+    Francois-Xavier Stellamans from the NATO Cyber Security Centre, with support from OpenAI Daybreak
+    | Iglocska | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147321
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147294
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 7.2
+  credit: >-
+    Francois-Xavier Stellamans | Iglocska | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147294
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-147266
   ghsa: null
   date: '2026-12-08'
@@ -96,6 +123,318 @@
     Francois-Xavier Stellamans | Jeroen Pinoy | iglocska | Claude Opus 5.5 | OpenAI Daybreak
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147168
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147136
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147136
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147135
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147135
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147084
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147084
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147083
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147083
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147082
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147082
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147081
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147081
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147080
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147080
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147079
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147079
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147076
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147076
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147069
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147069
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147065
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 9.6
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147065
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147058
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147058
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147057
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147057
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147056
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147056
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147048
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147048
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147044
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147044
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147043
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147043
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147042
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147042
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147041
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147041
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147040
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147040
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147039
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147039
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147038
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147038
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147037
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (sy1vi3)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147037
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147029
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147029
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147028
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: null
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147028
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147027
+  ghsa: null
+  date: '2026-12-08'
+  vendor: Mozilla
+  product: Firefox
+  cvss: 8.8
+  credit: OpenAI Codex Security (kylebot)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147027
   ghsa_link: null
   notes: null
   auto_discovered: true
@@ -267,6 +606,20 @@
   credit: Francois-Xavier Stellamans | iglocska | Claude Opus 5.5 | OpenAI Daybreak
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146997
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-120506
+  ghsa: null
+  date: '2026-12-08'
+  vendor: orjson
+  product: orjson
+  cvss: null
+  credit: >-
+    Thank you to Alexis Challande of Trail of Bits (alexis.challande@trailofbits.com) and OpenAI researchers
+    for independently discovering and reporting these vulnerabilities through agentic research using AI
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120506
   ghsa_link: null
   notes: null
   auto_discovered: true

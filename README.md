@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 398**
+**CURRENT CVE COUNT: 427**
 
 ## Distributions
 
@@ -40,10 +40,38 @@ This project is maintained on a best effort basis.
 | [CVE-2026-148048](https://www.cve.org/CVERecord?id=CVE-2026-148048) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (kylebot) High: Use after free in WebRTC (crbug 574066210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
 | [CVE-2026-148033](https://www.cve.org/CVERecord?id=CVE-2026-148033) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (kylebot) High: Type confusion in V8 (crbug 576441685; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
 | [CVE-2026-147984](https://www.cve.org/CVERecord?id=CVE-2026-147984) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Out of bounds read in CSS (crbug 590287812; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
+| [CVE-2026-147321](https://www.cve.org/CVERecord?id=CVE-2026-147321) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans from the NATO Cyber Security Centre, with support from OpenAI Daybreak \| Iglocska \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-147294](https://www.cve.org/CVERecord?id=CVE-2026-147294) | 2026-12-08 | MISP | MISP | 7.2 |  | Francois-Xavier Stellamans \| Iglocska \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
 | [CVE-2026-147266](https://www.cve.org/CVERecord?id=CVE-2026-147266) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
 | [CVE-2026-147264](https://www.cve.org/CVERecord?id=CVE-2026-147264) | 2026-12-08 | MISP | MISP | 8.7 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-147170](https://www.cve.org/CVERecord?id=CVE-2026-147170) | 2026-12-08 | MISP | MISP | 9.4 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
 | [CVE-2026-147168](https://www.cve.org/CVERecord?id=CVE-2026-147168) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans \| Jeroen Pinoy \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-147136](https://www.cve.org/CVERecord?id=CVE-2026-147136) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147135](https://www.cve.org/CVERecord?id=CVE-2026-147135) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147084](https://www.cve.org/CVERecord?id=CVE-2026-147084) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147083](https://www.cve.org/CVERecord?id=CVE-2026-147083) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147082](https://www.cve.org/CVERecord?id=CVE-2026-147082) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147081](https://www.cve.org/CVERecord?id=CVE-2026-147081) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147080](https://www.cve.org/CVERecord?id=CVE-2026-147080) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147079](https://www.cve.org/CVERecord?id=CVE-2026-147079) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147076](https://www.cve.org/CVERecord?id=CVE-2026-147076) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147069](https://www.cve.org/CVERecord?id=CVE-2026-147069) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147065](https://www.cve.org/CVERecord?id=CVE-2026-147065) | 2026-12-08 | Mozilla | Firefox | 9.6 |  | OpenAI Codex Security (kylebot) |
+| [CVE-2026-147058](https://www.cve.org/CVERecord?id=CVE-2026-147058) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147057](https://www.cve.org/CVERecord?id=CVE-2026-147057) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147056](https://www.cve.org/CVERecord?id=CVE-2026-147056) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147048](https://www.cve.org/CVERecord?id=CVE-2026-147048) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147044](https://www.cve.org/CVERecord?id=CVE-2026-147044) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147043](https://www.cve.org/CVERecord?id=CVE-2026-147043) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147042](https://www.cve.org/CVERecord?id=CVE-2026-147042) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147041](https://www.cve.org/CVERecord?id=CVE-2026-147041) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147040](https://www.cve.org/CVERecord?id=CVE-2026-147040) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147039](https://www.cve.org/CVERecord?id=CVE-2026-147039) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147038](https://www.cve.org/CVERecord?id=CVE-2026-147038) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147037](https://www.cve.org/CVERecord?id=CVE-2026-147037) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147029](https://www.cve.org/CVERecord?id=CVE-2026-147029) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (kylebot) |
+| [CVE-2026-147028](https://www.cve.org/CVERecord?id=CVE-2026-147028) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (kylebot) |
+| [CVE-2026-147027](https://www.cve.org/CVERecord?id=CVE-2026-147027) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (kylebot) |
 | [CVE-2026-147012](https://www.cve.org/CVERecord?id=CVE-2026-147012) | 2026-12-08 | MISP | MISP | 7.1 |  | OpenAI Daybreak \| Iglocska \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-147011](https://www.cve.org/CVERecord?id=CVE-2026-147011) | 2026-12-08 | MISP | MISP | 7.1 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
 | [CVE-2026-147010](https://www.cve.org/CVERecord?id=CVE-2026-147010) | 2026-12-08 | MISP | MISP | 6.9 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
@@ -58,6 +86,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-146999](https://www.cve.org/CVERecord?id=CVE-2026-146999) | 2026-12-08 | MISP | MISP | 5.3 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-146998](https://www.cve.org/CVERecord?id=CVE-2026-146998) | 2026-12-08 | MISP | MISP | 10.0 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-146997](https://www.cve.org/CVERecord?id=CVE-2026-146997) | 2026-12-08 | MISP | MISP | 5.1 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-120506](https://www.cve.org/CVERecord?id=CVE-2026-120506) | 2026-12-08 | orjson | orjson |  |  | Thank you to Alexis Challande of Trail of Bits (alexis.challande@trailofbits.com) and OpenAI researchers for independently discovering and reporting these vulnerabilities through agentic research using AI |
 | [CVE-2026-145366](https://www.cve.org/CVERecord?id=CVE-2026-145366) | 2026-12-04 | istio.io | istio | 8.2 |  |  |
 | [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
