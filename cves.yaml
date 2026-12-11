@@ -50,6 +50,226 @@
   notes: >-
     High: Out of bounds read in CSS (crbug 590287812; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html)
   auto_discovered: true
+- cve: CVE-2026-147266
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: Francois-Xavier Stellamans | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147266
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147264
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 8.7
+  credit: OpenAI Daybreak | iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147264
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147170
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 9.4
+  credit: iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147170
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147168
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: >-
+    Francois-Xavier Stellamans | Jeroen Pinoy | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147168
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147012
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 7.1
+  credit: >-
+    OpenAI Daybreak | Iglocska | iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147012
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147011
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 7.1
+  credit: iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147011
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147010
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 6.9
+  credit: Francois-Xavier Stellamans | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147010
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147009
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: >-
+    Francois-Xavier Stellamans | Iglocska | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147009
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147008
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.1
+  credit: >-
+    OpenAI Daybreak | Jeroen Pinoy | iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147008
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147007
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: OpenAI Daybreak | iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147007
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147006
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 6.9
+  credit: iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147006
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147005
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147005
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147003
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147003
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147001
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147001
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-147000
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: Francois-Xavier Stellamans | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147000
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-146999
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.3
+  credit: OpenAI Daybreak | iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146999
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-146998
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 10.0
+  credit: OpenAI Daybreak | iglocska | Claude Opus 5.5 | Francois-Xavier Stellamans
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146998
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-146997
+  ghsa: null
+  date: '2026-12-08'
+  vendor: MISP
+  product: MISP
+  cvss: 5.1
+  credit: Francois-Xavier Stellamans | iglocska | Claude Opus 5.5 | OpenAI Daybreak
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146997
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-145366
   ghsa: GHSA-jjv7-h974-mjch
   date: '2026-12-04'

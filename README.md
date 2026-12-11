@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 380**
+**CURRENT CVE COUNT: 398**
 
 ## Distributions
 
@@ -40,6 +40,24 @@ This project is maintained on a best effort basis.
 | [CVE-2026-148048](https://www.cve.org/CVERecord?id=CVE-2026-148048) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (kylebot) High: Use after free in WebRTC (crbug 574066210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
 | [CVE-2026-148033](https://www.cve.org/CVERecord?id=CVE-2026-148033) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (kylebot) High: Type confusion in V8 (crbug 576441685; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
 | [CVE-2026-147984](https://www.cve.org/CVERecord?id=CVE-2026-147984) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Out of bounds read in CSS (crbug 590287812; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
+| [CVE-2026-147266](https://www.cve.org/CVERecord?id=CVE-2026-147266) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-147264](https://www.cve.org/CVERecord?id=CVE-2026-147264) | 2026-12-08 | MISP | MISP | 8.7 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
+| [CVE-2026-147170](https://www.cve.org/CVERecord?id=CVE-2026-147170) | 2026-12-08 | MISP | MISP | 9.4 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
+| [CVE-2026-147168](https://www.cve.org/CVERecord?id=CVE-2026-147168) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans \| Jeroen Pinoy \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-147012](https://www.cve.org/CVERecord?id=CVE-2026-147012) | 2026-12-08 | MISP | MISP | 7.1 |  | OpenAI Daybreak \| Iglocska \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
+| [CVE-2026-147011](https://www.cve.org/CVERecord?id=CVE-2026-147011) | 2026-12-08 | MISP | MISP | 7.1 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
+| [CVE-2026-147010](https://www.cve.org/CVERecord?id=CVE-2026-147010) | 2026-12-08 | MISP | MISP | 6.9 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-147009](https://www.cve.org/CVERecord?id=CVE-2026-147009) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans \| Iglocska \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-147008](https://www.cve.org/CVERecord?id=CVE-2026-147008) | 2026-12-08 | MISP | MISP | 5.1 |  | OpenAI Daybreak \| Jeroen Pinoy \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
+| [CVE-2026-147007](https://www.cve.org/CVERecord?id=CVE-2026-147007) | 2026-12-08 | MISP | MISP | 5.3 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
+| [CVE-2026-147006](https://www.cve.org/CVERecord?id=CVE-2026-147006) | 2026-12-08 | MISP | MISP | 6.9 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
+| [CVE-2026-147005](https://www.cve.org/CVERecord?id=CVE-2026-147005) | 2026-12-08 | MISP | MISP | 5.3 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
+| [CVE-2026-147003](https://www.cve.org/CVERecord?id=CVE-2026-147003) | 2026-12-08 | MISP | MISP | 5.3 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
+| [CVE-2026-147001](https://www.cve.org/CVERecord?id=CVE-2026-147001) | 2026-12-08 | MISP | MISP | 5.3 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
+| [CVE-2026-147000](https://www.cve.org/CVERecord?id=CVE-2026-147000) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
+| [CVE-2026-146999](https://www.cve.org/CVERecord?id=CVE-2026-146999) | 2026-12-08 | MISP | MISP | 5.3 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
+| [CVE-2026-146998](https://www.cve.org/CVERecord?id=CVE-2026-146998) | 2026-12-08 | MISP | MISP | 10.0 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
+| [CVE-2026-146997](https://www.cve.org/CVERecord?id=CVE-2026-146997) | 2026-12-08 | MISP | MISP | 5.1 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
 | [CVE-2026-145366](https://www.cve.org/CVERecord?id=CVE-2026-145366) | 2026-12-04 | istio.io | istio | 8.2 |  |  |
 | [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
