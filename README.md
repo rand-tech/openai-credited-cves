@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 427**
+**CURRENT CVE COUNT: 431**
 
 ## Distributions
 
@@ -36,6 +36,10 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-133569](https://www.cve.org/CVERecord?id=CVE-2026-133569) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  | Adel Karimi (Perplexity) \| OpenAI Security Research |
+| [CVE-2026-133557](https://www.cve.org/CVERecord?id=CVE-2026-133557) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  | Ben Morris (Anthropic) \| huhpn (Independent Security Researcher) \| OpenAI Security Research |
+| [CVE-2026-126533](https://www.cve.org/CVERecord?id=CVE-2026-126533) | 2026-12-09 | Kubernetes | kube-controller-manager | 8.8 |  | OpenAI \| Chris Ayoub |
+| [CVE-2026-124275](https://www.cve.org/CVERecord?id=CVE-2026-124275) | 2026-12-09 | Kubernetes | kube-apiserver | 8.0 |  | OpenAI \| Chris Ayoub |
 | [CVE-2026-148115](https://www.cve.org/CVERecord?id=CVE-2026-148115) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Buffer overflow in Turbolev (crbug 587040689; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
 | [CVE-2026-148048](https://www.cve.org/CVERecord?id=CVE-2026-148048) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (kylebot) High: Use after free in WebRTC (crbug 574066210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
 | [CVE-2026-148033](https://www.cve.org/CVERecord?id=CVE-2026-148033) | 2026-12-08 | Google | Chrome | 8.8 |  | OpenAI Codex Security (kylebot) High: Type confusion in V8 (crbug 576441685; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) |
