@@ -1,3 +1,53 @@
+- cve: CVE-2026-147155
+  ghsa: null
+  date: '2026-12-10'
+  vendor: Keycloak
+  product: keycloak-operator
+  cvss: 6.5
+  credit: >-
+    Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting
+    this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147155
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-111189
+  ghsa: null
+  date: '2026-12-10'
+  vendor: ijl
+  product: orjson
+  cvss: 6.8
+  credit: OpenAI (OutboundDisclosures@openai.com)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-111189
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-111186
+  ghsa: null
+  date: '2026-12-10'
+  vendor: ijl
+  product: orjson
+  cvss: 8.4
+  credit: OpenAI (OutboundDisclosures@openai.com)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-111186
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-111182
+  ghsa: null
+  date: '2026-12-10'
+  vendor: ijl
+  product: orjson
+  cvss: null
+  credit: OpenAI (OutboundDisclosures@openai.com)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-111182
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-133569
   ghsa: null
   date: '2026-12-09'
@@ -45,6 +95,20 @@
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-124275
   ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-0342
+  ghsa: null
+  date: '2026-12-09'
+  vendor: Palo Alto Networks
+  product: Cloud NGFW
+  cvss: 8.3
+  credit: Rotem Bar (internal reporter), Hadrian and OpenAI
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-0342
+  ghsa_link: null
+  cisa_kev: true
+  kev_date_added: '2026-12-10'
   notes: null
   auto_discovered: true
 - cve: CVE-2026-148115
@@ -396,7 +460,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 9.6
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147041
@@ -468,7 +532,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 9.6
   credit: OpenAI Codex Security (kylebot)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147028
