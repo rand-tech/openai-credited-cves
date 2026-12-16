@@ -147,7 +147,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 7.5
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153108
@@ -665,7 +665,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147037

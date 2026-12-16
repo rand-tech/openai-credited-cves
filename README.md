@@ -47,7 +47,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-153137](https://www.cve.org/CVERecord?id=CVE-2026-153137) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Preload (crbug 589816930; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153129](https://www.cve.org/CVERecord?id=CVE-2026-153129) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592533078; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153112](https://www.cve.org/CVERecord?id=CVE-2026-153112) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590200884; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153108](https://www.cve.org/CVERecord?id=CVE-2026-153108) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153108](https://www.cve.org/CVERecord?id=CVE-2026-153108) | 2026-12-15 | Google | Chrome | 7.5 |  | OpenAI Codex Security (amyb) High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-147155](https://www.cve.org/CVERecord?id=CVE-2026-147155) | 2026-12-10 | Keycloak | keycloak-operator | 6.5 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
 | [CVE-2026-111189](https://www.cve.org/CVERecord?id=CVE-2026-111189) | 2026-12-10 | ijl | orjson | 6.8 |  | OpenAI (OutboundDisclosures@openai.com) |
 | [CVE-2026-111186](https://www.cve.org/CVERecord?id=CVE-2026-111186) | 2026-12-10 | ijl | orjson | 8.4 |  | OpenAI (OutboundDisclosures@openai.com) |
@@ -89,7 +89,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-147040](https://www.cve.org/CVERecord?id=CVE-2026-147040) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147039](https://www.cve.org/CVERecord?id=CVE-2026-147039) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147038](https://www.cve.org/CVERecord?id=CVE-2026-147038) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147037](https://www.cve.org/CVERecord?id=CVE-2026-147037) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147037](https://www.cve.org/CVERecord?id=CVE-2026-147037) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147029](https://www.cve.org/CVERecord?id=CVE-2026-147029) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (kylebot) |
 | [CVE-2026-147028](https://www.cve.org/CVERecord?id=CVE-2026-147028) | 2026-12-08 | Mozilla | Firefox | 9.6 |  | OpenAI Codex Security (kylebot) |
 | [CVE-2026-147027](https://www.cve.org/CVERecord?id=CVE-2026-147027) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (kylebot) |
