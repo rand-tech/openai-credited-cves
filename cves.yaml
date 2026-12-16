@@ -1,3 +1,160 @@
+- cve: CVE-2026-153265
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153265
+  ghsa_link: null
+  notes: >-
+    High: Buffer overflow in V8 (crbug 592581501; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153230
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153230
+  ghsa_link: null
+  notes: >-
+    High: Use after free in Blink (crbug 590289210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153204
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153204
+  ghsa_link: null
+  notes: >-
+    High: Use after free in Geometry (crbug 589824264; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153203
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153203
+  ghsa_link: null
+  notes: >-
+    High: Use after free in Loader (crbug 589824263; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153195
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153195
+  ghsa_link: null
+  notes: >-
+    High: Concurrent execution using shared resource with improper synchronization in V8 (crbug 585624829;
+    https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153192
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153192
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 585624822; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153183
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153183
+  ghsa_link: null
+  notes: >-
+    High: Use after free in CSS (crbug 590209766; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153147
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153147
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 592434809; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153137
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153137
+  ghsa_link: null
+  notes: >-
+    High: Use after free in Preload (crbug 589816930; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153129
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153129
+  ghsa_link: null
+  notes: >-
+    High: Type confusion in V8 (crbug 592533078; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153112
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153112
+  ghsa_link: null
+  notes: >-
+    High: Use after free in CSS (crbug 590200884; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-153108
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Google
+  product: Chrome
+  cvss: null
+  credit: OpenAI Codex Security (amyb)
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153108
+  ghsa_link: null
+  notes: >-
+    High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
 - cve: CVE-2026-147155
   ghsa: null
   date: '2026-12-10'
@@ -41,7 +198,7 @@
   date: '2026-12-10'
   vendor: ijl
   product: orjson
-  cvss: null
+  cvss: 8.2
   credit: OpenAI (OutboundDisclosures@openai.com)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-111182
@@ -244,7 +401,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.1
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147136
@@ -256,7 +413,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.1
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147135
@@ -268,7 +425,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147084
@@ -292,7 +449,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147082
@@ -304,7 +461,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 6.5
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147081
@@ -376,7 +533,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 9.3
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147058
@@ -388,7 +545,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147057
@@ -424,7 +581,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 6.5
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147044
@@ -436,7 +593,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.1
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147043
@@ -448,7 +605,7 @@
   date: '2026-12-08'
   vendor: Mozilla
   product: Firefox
-  cvss: null
+  cvss: 8.1
   credit: OpenAI Codex Security (sy1vi3)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-147042
@@ -727,7 +884,7 @@
   date: '2026-12-08'
   vendor: orjson
   product: orjson
-  cvss: null
+  cvss: 9.8
   credit: >-
     Thank you to Alexis Challande of Trail of Bits (alexis.challande@trailofbits.com) and OpenAI researchers
     for independently discovering and reporting these vulnerabilities through agentic research using AI

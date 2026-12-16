@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 436**
+**CURRENT CVE COUNT: 448**
 
 ## Distributions
 
@@ -36,10 +36,22 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-153265](https://www.cve.org/CVERecord?id=CVE-2026-153265) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Buffer overflow in V8 (crbug 592581501; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153230](https://www.cve.org/CVERecord?id=CVE-2026-153230) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Blink (crbug 590289210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153204](https://www.cve.org/CVERecord?id=CVE-2026-153204) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Geometry (crbug 589824264; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153203](https://www.cve.org/CVERecord?id=CVE-2026-153203) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Loader (crbug 589824263; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153195](https://www.cve.org/CVERecord?id=CVE-2026-153195) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Concurrent execution using shared resource with improper synchronization in V8 (crbug 585624829; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153192](https://www.cve.org/CVERecord?id=CVE-2026-153192) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 585624822; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153183](https://www.cve.org/CVERecord?id=CVE-2026-153183) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590209766; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153147](https://www.cve.org/CVERecord?id=CVE-2026-153147) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592434809; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153137](https://www.cve.org/CVERecord?id=CVE-2026-153137) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Preload (crbug 589816930; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153129](https://www.cve.org/CVERecord?id=CVE-2026-153129) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592533078; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153112](https://www.cve.org/CVERecord?id=CVE-2026-153112) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590200884; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153108](https://www.cve.org/CVERecord?id=CVE-2026-153108) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-147155](https://www.cve.org/CVERecord?id=CVE-2026-147155) | 2026-12-10 | Keycloak | keycloak-operator | 6.5 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
 | [CVE-2026-111189](https://www.cve.org/CVERecord?id=CVE-2026-111189) | 2026-12-10 | ijl | orjson | 6.8 |  | OpenAI (OutboundDisclosures@openai.com) |
 | [CVE-2026-111186](https://www.cve.org/CVERecord?id=CVE-2026-111186) | 2026-12-10 | ijl | orjson | 8.4 |  | OpenAI (OutboundDisclosures@openai.com) |
-| [CVE-2026-111182](https://www.cve.org/CVERecord?id=CVE-2026-111182) | 2026-12-10 | ijl | orjson |  |  | OpenAI (OutboundDisclosures@openai.com) |
+| [CVE-2026-111182](https://www.cve.org/CVERecord?id=CVE-2026-111182) | 2026-12-10 | ijl | orjson | 8.2 |  | OpenAI (OutboundDisclosures@openai.com) |
 | [CVE-2026-133569](https://www.cve.org/CVERecord?id=CVE-2026-133569) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  | Adel Karimi (Perplexity) \| OpenAI Security Research |
 | [CVE-2026-133557](https://www.cve.org/CVERecord?id=CVE-2026-133557) | 2026-12-09 | NLnet Labs | Unbound | 9.3 |  | Ben Morris (Anthropic) \| huhpn (Independent Security Researcher) \| OpenAI Security Research |
 | [CVE-2026-126533](https://www.cve.org/CVERecord?id=CVE-2026-126533) | 2026-12-09 | Kubernetes | kube-controller-manager | 8.8 |  | OpenAI \| Chris Ayoub |
@@ -55,24 +67,24 @@ This project is maintained on a best effort basis.
 | [CVE-2026-147264](https://www.cve.org/CVERecord?id=CVE-2026-147264) | 2026-12-08 | MISP | MISP | 8.7 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-147170](https://www.cve.org/CVERecord?id=CVE-2026-147170) | 2026-12-08 | MISP | MISP | 9.4 |  | iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans \| OpenAI Daybreak |
 | [CVE-2026-147168](https://www.cve.org/CVERecord?id=CVE-2026-147168) | 2026-12-08 | MISP | MISP | 5.3 |  | Francois-Xavier Stellamans \| Jeroen Pinoy \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
-| [CVE-2026-147136](https://www.cve.org/CVERecord?id=CVE-2026-147136) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147135](https://www.cve.org/CVERecord?id=CVE-2026-147135) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147084](https://www.cve.org/CVERecord?id=CVE-2026-147084) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147136](https://www.cve.org/CVERecord?id=CVE-2026-147136) | 2026-12-08 | Mozilla | Firefox | 8.1 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147135](https://www.cve.org/CVERecord?id=CVE-2026-147135) | 2026-12-08 | Mozilla | Firefox | 8.1 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147084](https://www.cve.org/CVERecord?id=CVE-2026-147084) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147083](https://www.cve.org/CVERecord?id=CVE-2026-147083) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147082](https://www.cve.org/CVERecord?id=CVE-2026-147082) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147081](https://www.cve.org/CVERecord?id=CVE-2026-147081) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147082](https://www.cve.org/CVERecord?id=CVE-2026-147082) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147081](https://www.cve.org/CVERecord?id=CVE-2026-147081) | 2026-12-08 | Mozilla | Firefox | 6.5 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147080](https://www.cve.org/CVERecord?id=CVE-2026-147080) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147079](https://www.cve.org/CVERecord?id=CVE-2026-147079) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147076](https://www.cve.org/CVERecord?id=CVE-2026-147076) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147069](https://www.cve.org/CVERecord?id=CVE-2026-147069) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147065](https://www.cve.org/CVERecord?id=CVE-2026-147065) | 2026-12-08 | Mozilla | Firefox | 9.6 |  | OpenAI Codex Security (kylebot) |
-| [CVE-2026-147058](https://www.cve.org/CVERecord?id=CVE-2026-147058) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147057](https://www.cve.org/CVERecord?id=CVE-2026-147057) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147058](https://www.cve.org/CVERecord?id=CVE-2026-147058) | 2026-12-08 | Mozilla | Firefox | 9.3 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147057](https://www.cve.org/CVERecord?id=CVE-2026-147057) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147056](https://www.cve.org/CVERecord?id=CVE-2026-147056) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147048](https://www.cve.org/CVERecord?id=CVE-2026-147048) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147044](https://www.cve.org/CVERecord?id=CVE-2026-147044) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147043](https://www.cve.org/CVERecord?id=CVE-2026-147043) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
-| [CVE-2026-147042](https://www.cve.org/CVERecord?id=CVE-2026-147042) | 2026-12-08 | Mozilla | Firefox |  |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147044](https://www.cve.org/CVERecord?id=CVE-2026-147044) | 2026-12-08 | Mozilla | Firefox | 6.5 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147043](https://www.cve.org/CVERecord?id=CVE-2026-147043) | 2026-12-08 | Mozilla | Firefox | 8.1 |  | OpenAI Codex Security (sy1vi3) |
+| [CVE-2026-147042](https://www.cve.org/CVERecord?id=CVE-2026-147042) | 2026-12-08 | Mozilla | Firefox | 8.1 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147041](https://www.cve.org/CVERecord?id=CVE-2026-147041) | 2026-12-08 | Mozilla | Firefox | 9.6 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147040](https://www.cve.org/CVERecord?id=CVE-2026-147040) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
 | [CVE-2026-147039](https://www.cve.org/CVERecord?id=CVE-2026-147039) | 2026-12-08 | Mozilla | Firefox | 8.8 |  | OpenAI Codex Security (sy1vi3) |
@@ -95,7 +107,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-146999](https://www.cve.org/CVERecord?id=CVE-2026-146999) | 2026-12-08 | MISP | MISP | 5.3 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-146998](https://www.cve.org/CVERecord?id=CVE-2026-146998) | 2026-12-08 | MISP | MISP | 10.0 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-146997](https://www.cve.org/CVERecord?id=CVE-2026-146997) | 2026-12-08 | MISP | MISP | 5.1 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
-| [CVE-2026-120506](https://www.cve.org/CVERecord?id=CVE-2026-120506) | 2026-12-08 | orjson | orjson |  |  | Thank you to Alexis Challande of Trail of Bits (alexis.challande@trailofbits.com) and OpenAI researchers for independently discovering and reporting these vulnerabilities through agentic research using AI |
+| [CVE-2026-120506](https://www.cve.org/CVERecord?id=CVE-2026-120506) | 2026-12-08 | orjson | orjson | 9.8 |  | Thank you to Alexis Challande of Trail of Bits (alexis.challande@trailofbits.com) and OpenAI researchers for independently discovering and reporting these vulnerabilities through agentic research using AI |
 | [CVE-2026-145366](https://www.cve.org/CVERecord?id=CVE-2026-145366) | 2026-12-04 | istio.io | istio | 8.2 |  |  |
 | [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
