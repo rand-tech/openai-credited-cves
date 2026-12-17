@@ -155,6 +155,32 @@
   notes: >-
     High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
   auto_discovered: true
+- cve: CVE-2026-133434
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Red Hat
+  product: New Red Hat build of Keycloak 26.4.19
+  cvss: 8.1
+  credit: >-
+    Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting
+    this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-133434
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-58221
+  ghsa: null
+  date: '2026-12-15'
+  vendor: Samba
+  product: Samba
+  cvss: 8.8
+  credit: Red Hat would like to thank OpenAI Security Research for reporting this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-58221
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-126983
   ghsa: null
   date: '2026-12-11'

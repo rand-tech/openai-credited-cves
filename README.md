@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 450**
+**CURRENT CVE COUNT: 452**
 
 ## Distributions
 
@@ -48,6 +48,8 @@ This project is maintained on a best effort basis.
 | [CVE-2026-153129](https://www.cve.org/CVERecord?id=CVE-2026-153129) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592533078; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153112](https://www.cve.org/CVERecord?id=CVE-2026-153112) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590200884; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153108](https://www.cve.org/CVERecord?id=CVE-2026-153108) | 2026-12-15 | Google | Chrome | 7.5 |  | OpenAI Codex Security (amyb) High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-133434](https://www.cve.org/CVERecord?id=CVE-2026-133434) | 2026-12-15 | Red Hat | New Red Hat build of Keycloak 26.4.19 | 8.1 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
+| [CVE-2026-58221](https://www.cve.org/CVERecord?id=CVE-2026-58221) | 2026-12-15 | Samba | Samba | 8.8 |  | Red Hat would like to thank OpenAI Security Research for reporting this issue. |
 | [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983) | 2026-12-11 | Samba | Samba | 7.4 |  | Red Hat would like to thank Ian Bridges, James Burton, and OpenAI Security Research for reporting this issue. |
 | [CVE-2026-120972](https://www.cve.org/CVERecord?id=CVE-2026-120972) | 2026-12-11 | Samba | Samba | 8.3 |  | Red Hat would like to thank James Burton, Moritz Theile, OpenAI Security Research, and Ozgun Kultekin (Wakefield) for reporting this issue. |
 | [CVE-2026-147155](https://www.cve.org/CVERecord?id=CVE-2026-147155) | 2026-12-10 | Keycloak | keycloak-operator | 6.5 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
