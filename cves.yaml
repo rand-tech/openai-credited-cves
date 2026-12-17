@@ -3,7 +3,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153265
@@ -16,7 +16,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153230
@@ -29,7 +29,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153204
@@ -42,7 +42,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153203
@@ -55,7 +55,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153195
@@ -69,7 +69,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153192
@@ -82,7 +82,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153183
@@ -95,7 +95,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153147
@@ -108,7 +108,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153137
@@ -121,7 +121,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153129
@@ -134,7 +134,7 @@
   date: '2026-12-15'
   vendor: Google
   product: Chrome
-  cvss: null
+  cvss: 8.8
   credit: OpenAI Codex Security (amyb)
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-153112
@@ -154,6 +154,34 @@
   ghsa_link: null
   notes: >-
     High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html)
+  auto_discovered: true
+- cve: CVE-2026-126983
+  ghsa: null
+  date: '2026-12-11'
+  vendor: Samba
+  product: Samba
+  cvss: 7.4
+  credit: >-
+    Red Hat would like to thank Ian Bridges, James Burton, and OpenAI Security Research for reporting
+    this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-126983
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-120972
+  ghsa: null
+  date: '2026-12-11'
+  vendor: Samba
+  product: Samba
+  cvss: 8.3
+  credit: >-
+    Red Hat would like to thank James Burton, Moritz Theile, OpenAI Security Research, and Ozgun Kultekin
+    (Wakefield) for reporting this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120972
+  ghsa_link: null
+  notes: null
   auto_discovered: true
 - cve: CVE-2026-147155
   ghsa: null

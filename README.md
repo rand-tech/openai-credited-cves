@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 448**
+**CURRENT CVE COUNT: 450**
 
 ## Distributions
 
@@ -36,18 +36,20 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
-| [CVE-2026-153265](https://www.cve.org/CVERecord?id=CVE-2026-153265) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Buffer overflow in V8 (crbug 592581501; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153230](https://www.cve.org/CVERecord?id=CVE-2026-153230) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Blink (crbug 590289210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153204](https://www.cve.org/CVERecord?id=CVE-2026-153204) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Geometry (crbug 589824264; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153203](https://www.cve.org/CVERecord?id=CVE-2026-153203) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Loader (crbug 589824263; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153195](https://www.cve.org/CVERecord?id=CVE-2026-153195) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Concurrent execution using shared resource with improper synchronization in V8 (crbug 585624829; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153192](https://www.cve.org/CVERecord?id=CVE-2026-153192) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 585624822; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153183](https://www.cve.org/CVERecord?id=CVE-2026-153183) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590209766; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153147](https://www.cve.org/CVERecord?id=CVE-2026-153147) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592434809; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153137](https://www.cve.org/CVERecord?id=CVE-2026-153137) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in Preload (crbug 589816930; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153129](https://www.cve.org/CVERecord?id=CVE-2026-153129) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592533078; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
-| [CVE-2026-153112](https://www.cve.org/CVERecord?id=CVE-2026-153112) | 2026-12-15 | Google | Chrome |  |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590200884; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153265](https://www.cve.org/CVERecord?id=CVE-2026-153265) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Buffer overflow in V8 (crbug 592581501; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153230](https://www.cve.org/CVERecord?id=CVE-2026-153230) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in Blink (crbug 590289210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153204](https://www.cve.org/CVERecord?id=CVE-2026-153204) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in Geometry (crbug 589824264; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153203](https://www.cve.org/CVERecord?id=CVE-2026-153203) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in Loader (crbug 589824263; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153195](https://www.cve.org/CVERecord?id=CVE-2026-153195) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Concurrent execution using shared resource with improper synchronization in V8 (crbug 585624829; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153192](https://www.cve.org/CVERecord?id=CVE-2026-153192) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 585624822; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153183](https://www.cve.org/CVERecord?id=CVE-2026-153183) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590209766; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153147](https://www.cve.org/CVERecord?id=CVE-2026-153147) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592434809; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153137](https://www.cve.org/CVERecord?id=CVE-2026-153137) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in Preload (crbug 589816930; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153129](https://www.cve.org/CVERecord?id=CVE-2026-153129) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Type confusion in V8 (crbug 592533078; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-153112](https://www.cve.org/CVERecord?id=CVE-2026-153112) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in CSS (crbug 590200884; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153108](https://www.cve.org/CVERecord?id=CVE-2026-153108) | 2026-12-15 | Google | Chrome | 7.5 |  | OpenAI Codex Security (amyb) High: Race condition in V8 (crbug 585625637; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
+| [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983) | 2026-12-11 | Samba | Samba | 7.4 |  | Red Hat would like to thank Ian Bridges, James Burton, and OpenAI Security Research for reporting this issue. |
+| [CVE-2026-120972](https://www.cve.org/CVERecord?id=CVE-2026-120972) | 2026-12-11 | Samba | Samba | 8.3 |  | Red Hat would like to thank James Burton, Moritz Theile, OpenAI Security Research, and Ozgun Kultekin (Wakefield) for reporting this issue. |
 | [CVE-2026-147155](https://www.cve.org/CVERecord?id=CVE-2026-147155) | 2026-12-10 | Keycloak | keycloak-operator | 6.5 |  | Red Hat would like to thank Bruno Oliveira - abstractj (in collaboration with OpenAI) for reporting this issue. |
 | [CVE-2026-111189](https://www.cve.org/CVERecord?id=CVE-2026-111189) | 2026-12-10 | ijl | orjson | 6.8 |  | OpenAI (OutboundDisclosures@openai.com) |
 | [CVE-2026-111186](https://www.cve.org/CVERecord?id=CVE-2026-111186) | 2026-12-10 | ijl | orjson | 8.4 |  | OpenAI (OutboundDisclosures@openai.com) |
