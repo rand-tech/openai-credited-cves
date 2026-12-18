@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261217",
+  "last_run_date": "20261218",
   "opened_finding_keys": [
     "+ mm-fix-address-wraparound-when-scanning-large-folio-ptes.patch added to mm-hotfixes-unstable branch",
     "+ mm-khugepaged-flush-deferred-unmaps-before-dropping-a-failed-folio.patch added to mm-hotfixes-unstable branch",
@@ -900,6 +900,8 @@
     "https://lore.kernel.org/all/20261216145344.285234917@linuxfoundation.org",
     "https://lore.kernel.org/all/20261216145351.635795748@linuxfoundation.org",
     "https://lore.kernel.org/all/2026121619-CVE-2026-145930-41d3@gregkh",
+    "https://lore.kernel.org/all/20261217183907.GA599975@ax162",
+    "https://lore.kernel.org/all/20261217194358.O55jXhkd-lkp@intel.com",
     "https://lore.kernel.org/all/24287f78-a962-470f-99eb-2624d8ac3bad@linux.dev",
     "https://lore.kernel.org/all/24b80e47c623063ee9d717ff051a746b9d226a86.camel@kernel.org",
     "https://lore.kernel.org/all/2d8bd17f-3d1d-452c-8e81-716ca18a72ca@linux.dev",
@@ -932,6 +934,7 @@
     "https://lore.kernel.org/all/B6DC246E-E385-4B15-9B37-EAF6DFFCA5D3@nvidia.com",
     "https://lore.kernel.org/all/BDDECC2C-B5E2-468E-93DC-C5C5040BB1B1@nvidia.com",
     "https://lore.kernel.org/all/CAADnVQJ=nsuU6GTJFG8VnF1drWW9pQOy9=fB3UhUyRYAOUmGuQ@mail.gmail.com",
+    "https://lore.kernel.org/all/CAAhSdy0aMdhv2E6acD-EN6R=nxmmdDLXdBLyhGXBbjVGvP2GSg@mail.gmail.com",
     "https://lore.kernel.org/all/CAAhSdy20uA7f6RB1sNfNZrWRw+OGLo7p=7hapJN=81mmzR=mkA@mail.gmail.com",
     "https://lore.kernel.org/all/CACQ4AcjM=eQkaFBupHqGZD7v0Ah3D+y1x3W7Lbssbmr=9Ft2tg@mail.gmail.com",
     "https://lore.kernel.org/all/CAC_etQGXyhHe4vowrM4wLmhid56JcdsQZXdM+SFM-ZMnmG9wwg@mail.gmail.com",
