@@ -1,3 +1,27 @@
+- cve: CVE-2026-149818
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Google
+  product: gRPC Python (grpcio)
+  cvss: 9.2
+  credit: OpenAI Codex Security - Khai Tran | Damian Zgoda
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-149818
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-137554
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Red Hat
+  product: Red Hat Enterprise Linux 10
+  cvss: 9.8
+  credit: Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue.
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-137554
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-153265
   ghsa: null
   date: '2026-12-15'

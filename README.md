@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 452**
+**CURRENT CVE COUNT: 454**
 
 ## Distributions
 
@@ -36,6 +36,8 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-149818](https://www.cve.org/CVERecord?id=CVE-2026-149818) | 2026-12-16 | Google | gRPC Python (grpcio) | 9.2 |  | OpenAI Codex Security - Khai Tran \| Damian Zgoda |
+| [CVE-2026-137554](https://www.cve.org/CVERecord?id=CVE-2026-137554) | 2026-12-16 | Red Hat | Red Hat Enterprise Linux 10 | 9.8 |  | Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue. |
 | [CVE-2026-153265](https://www.cve.org/CVERecord?id=CVE-2026-153265) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Buffer overflow in V8 (crbug 592581501; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153230](https://www.cve.org/CVERecord?id=CVE-2026-153230) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in Blink (crbug 590289210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153204](https://www.cve.org/CVERecord?id=CVE-2026-153204) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in Geometry (crbug 589824264; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
