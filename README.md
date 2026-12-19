@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 454**
+**CURRENT CVE COUNT: 460**
 
 ## Distributions
 
@@ -36,6 +36,12 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-115437](https://www.cve.org/CVERecord?id=CVE-2026-115437) | 2026-12-17 | Intercede | MyID CMS | 5.3 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
+| [CVE-2026-115436](https://www.cve.org/CVERecord?id=CVE-2026-115436) | 2026-12-17 | Intercede | MyID CMS | 4.8 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
+| [CVE-2026-115435](https://www.cve.org/CVERecord?id=CVE-2026-115435) | 2026-12-17 | Intercede | MyID CMS | 6.9 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
+| [CVE-2026-115434](https://www.cve.org/CVERecord?id=CVE-2026-115434) | 2026-12-17 | Intercede | MyID CMS | 5.1 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
+| [CVE-2026-115433](https://www.cve.org/CVERecord?id=CVE-2026-115433) | 2026-12-17 | Intercede | MyID CMS | 8.7 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
+| [CVE-2026-115432](https://www.cve.org/CVERecord?id=CVE-2026-115432) | 2026-12-17 | Intercede | MyID CMS | 9.3 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
 | [CVE-2026-149818](https://www.cve.org/CVERecord?id=CVE-2026-149818) | 2026-12-16 | Google | gRPC Python (grpcio) | 9.2 |  | OpenAI Codex Security - Khai Tran \| Damian Zgoda |
 | [CVE-2026-137554](https://www.cve.org/CVERecord?id=CVE-2026-137554) | 2026-12-16 | Red Hat | Red Hat Enterprise Linux 10 | 9.8 |  | Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue. |
 | [CVE-2026-153265](https://www.cve.org/CVERecord?id=CVE-2026-153265) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Buffer overflow in V8 (crbug 592581501; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
