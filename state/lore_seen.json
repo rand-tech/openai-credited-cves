@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261218",
+  "last_run_date": "20261219",
   "opened_finding_keys": [
     "+ mm-fix-address-wraparound-when-scanning-large-folio-ptes.patch added to mm-hotfixes-unstable branch",
     "+ mm-khugepaged-flush-deferred-unmaps-before-dropping-a-failed-folio.patch added to mm-hotfixes-unstable branch",
@@ -132,6 +132,7 @@
     "https://lore.kernel.org/all/179434020493.26472.7236408102827538052.git-patchwork-notify@kernel.org",
     "https://lore.kernel.org/all/179438880431.814450.7452118974410716503.git-patchwork-notify@kernel.org",
     "https://lore.kernel.org/all/179553117713.3135.14906437423367847166@kernel.org",
+    "https://lore.kernel.org/all/1797489672.f4a2a7ab5e466e2a@kernel.org",
     "https://lore.kernel.org/all/1860F856-F780-478E-8BEF-D1B3C4058A1C@nvidia.com",
     "https://lore.kernel.org/all/1d850e66-2c8b-4912-829c-ab620de833e5@kernel.org",
     "https://lore.kernel.org/all/2026100301-daybed-eldercare-3d6d@gregkh",
