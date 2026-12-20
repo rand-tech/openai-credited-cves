@@ -82,6 +82,90 @@
   ghsa_link: null
   notes: null
   auto_discovered: true
+- cve: CVE-2026-146235
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146235
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-146234
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146234
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-146233
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Linux
+  product: Linux
+  cvss: 7.0
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146233
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-146206
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Linux
+  product: Linux
+  cvss: 7.7
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146206
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-146153
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Linux
+  product: Linux
+  cvss: 7.0
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-146153
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-145951
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Linux
+  product: Linux
+  cvss: 7.0
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-145951
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-145930
+  ghsa: null
+  date: '2026-12-16'
+  vendor: Linux
+  product: Linux
+  cvss: 7.8
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-145930
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-137554
   ghsa: null
   date: '2026-12-16'
@@ -1040,6 +1124,18 @@
     for independently discovering and reporting these vulnerabilities through agentic research using AI
   status: published
   cve_link: https://www.cve.org/CVERecord?id=CVE-2026-120506
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-143497
+  ghsa: null
+  date: '2026-12-07'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-143497
   ghsa_link: null
   notes: null
   auto_discovered: true

@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 460**
+**CURRENT CVE COUNT: 468**
 
 ## Distributions
 
@@ -43,6 +43,13 @@ This project is maintained on a best effort basis.
 | [CVE-2026-115433](https://www.cve.org/CVERecord?id=CVE-2026-115433) | 2026-12-17 | Intercede | MyID CMS | 8.7 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
 | [CVE-2026-115432](https://www.cve.org/CVERecord?id=CVE-2026-115432) | 2026-12-17 | Intercede | MyID CMS | 9.3 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
 | [CVE-2026-149818](https://www.cve.org/CVERecord?id=CVE-2026-149818) | 2026-12-16 | Google | gRPC Python (grpcio) | 9.2 |  | OpenAI Codex Security - Khai Tran \| Damian Zgoda |
+| [CVE-2026-146235](https://www.cve.org/CVERecord?id=CVE-2026-146235) | 2026-12-16 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-146234](https://www.cve.org/CVERecord?id=CVE-2026-146234) | 2026-12-16 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-146233](https://www.cve.org/CVERecord?id=CVE-2026-146233) | 2026-12-16 | Linux | Linux | 7.0 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-146206](https://www.cve.org/CVERecord?id=CVE-2026-146206) | 2026-12-16 | Linux | Linux | 7.7 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-146153](https://www.cve.org/CVERecord?id=CVE-2026-146153) | 2026-12-16 | Linux | Linux | 7.0 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-145951](https://www.cve.org/CVERecord?id=CVE-2026-145951) | 2026-12-16 | Linux | Linux | 7.0 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-145930](https://www.cve.org/CVERecord?id=CVE-2026-145930) | 2026-12-16 | Linux | Linux | 7.8 |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-137554](https://www.cve.org/CVERecord?id=CVE-2026-137554) | 2026-12-16 | Red Hat | Red Hat Enterprise Linux 10 | 9.8 |  | Red Hat would like to thank Dave Aitel (OpenAI) for reporting this issue. |
 | [CVE-2026-153265](https://www.cve.org/CVERecord?id=CVE-2026-153265) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Buffer overflow in V8 (crbug 592581501; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
 | [CVE-2026-153230](https://www.cve.org/CVERecord?id=CVE-2026-153230) | 2026-12-15 | Google | Chrome | 8.8 |  | OpenAI Codex Security (amyb) High: Use after free in Blink (crbug 590289210; https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html) |
@@ -120,6 +127,7 @@ This project is maintained on a best effort basis.
 | [CVE-2026-146998](https://www.cve.org/CVERecord?id=CVE-2026-146998) | 2026-12-08 | MISP | MISP | 10.0 |  | OpenAI Daybreak \| iglocska \| Claude Opus 5.5 \| Francois-Xavier Stellamans |
 | [CVE-2026-146997](https://www.cve.org/CVERecord?id=CVE-2026-146997) | 2026-12-08 | MISP | MISP | 5.1 |  | Francois-Xavier Stellamans \| iglocska \| Claude Opus 5.5 \| OpenAI Daybreak |
 | [CVE-2026-120506](https://www.cve.org/CVERecord?id=CVE-2026-120506) | 2026-12-08 | orjson | orjson | 9.8 |  | Thank you to Alexis Challande of Trail of Bits (alexis.challande@trailofbits.com) and OpenAI researchers for independently discovering and reporting these vulnerabilities through agentic research using AI |
+| [CVE-2026-143497](https://www.cve.org/CVERecord?id=CVE-2026-143497) | 2026-12-07 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-145366](https://www.cve.org/CVERecord?id=CVE-2026-145366) | 2026-12-04 | istio.io | istio | 8.2 |  |  |
 | [CVE-2026-143292](https://www.cve.org/CVERecord?id=CVE-2026-143292) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-143272](https://www.cve.org/CVERecord?id=CVE-2026-143272) | 2026-12-03 | Linux | Linux | 7.8 |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
