@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261219",
+  "last_run_date": "20261220",
   "opened_finding_keys": [
     "+ mm-fix-address-wraparound-when-scanning-large-folio-ptes.patch added to mm-hotfixes-unstable branch",
     "+ mm-khugepaged-flush-deferred-unmaps-before-dropping-a-failed-folio.patch added to mm-hotfixes-unstable branch",
@@ -903,6 +903,10 @@
     "https://lore.kernel.org/all/2026121619-CVE-2026-145930-41d3@gregkh",
     "https://lore.kernel.org/all/20261217183907.GA599975@ax162",
     "https://lore.kernel.org/all/20261217194358.O55jXhkd-lkp@intel.com",
+    "https://lore.kernel.org/all/2026121908-congress-levers-c5c0@gregkh",
+    "https://lore.kernel.org/all/2026121915-dusk-stainable-c345@gregkh",
+    "https://lore.kernel.org/all/2026121923-pavement-sabbath-1368@gregkh",
+    "https://lore.kernel.org/all/2026121928-sizing-pumice-cc22@gregkh",
     "https://lore.kernel.org/all/24287f78-a962-470f-99eb-2624d8ac3bad@linux.dev",
     "https://lore.kernel.org/all/24b80e47c623063ee9d717ff051a746b9d226a86.camel@kernel.org",
     "https://lore.kernel.org/all/2d8bd17f-3d1d-452c-8e81-716ca18a72ca@linux.dev",
@@ -1026,6 +1030,7 @@
     "https://lore.kernel.org/all/awRK74KlQb4lAxWD@chamomile",
     "https://lore.kernel.org/all/awf5zJTrZcgvdpOi@sgarzare-redhat",
     "https://lore.kernel.org/all/axK4JpigOca73bxS@gremlin",
+    "https://lore.kernel.org/all/aybyQT_cgnMCVjXZ@monoceros",
     "https://lore.kernel.org/all/b74oow6bhwdreed4fl55vjyllg6haqew3wetvfpep3saeu4rra@cr6un3h2yohg",
     "https://lore.kernel.org/all/b8d458c7-b9be-4d89-be48-940897695e6d@linux.dev",
     "https://lore.kernel.org/all/bd1ed1fa-2ff2-435c-8e0c-372802eb7187@linux.dev",
