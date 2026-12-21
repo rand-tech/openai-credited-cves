@@ -1,6 +1,6 @@
 {
   "last_fetch_timestamp": "2026-12-21T08:33:01.980Z",
-  "last_ghsa_modified": "2026-12-21T15:02:02Z",
+  "last_ghsa_modified": "2026-12-21T22:57:06Z",
   "pending_cve_ids": [],
   "pending_ghsa_ids": [],
   "seen_cve_ids": [
@@ -392,6 +392,7 @@
     "GHSA-298x-8vc9-pjwx",
     "GHSA-2j4q-f2vm-c8hx",
     "GHSA-2mhj-6r3c-c9xj",
+    "GHSA-2r6c-v64r-p5jv",
     "GHSA-2vh9-42vm-xmv2",
     "GHSA-2wqp-q3c6-ccj5",
     "GHSA-2xv2-w8cq-5gxw",
@@ -413,6 +414,7 @@
     "GHSA-7vq9-r7c4-w548",
     "GHSA-7xg6-2942-h668",
     "GHSA-7xgj-8392-5q4r",
+    "GHSA-7xwr-54x4-9f9j",
     "GHSA-8397-8qf6-f2gm",
     "GHSA-85v3-gwcw-9r6h",
     "GHSA-863v-qwvv-xg3r",
