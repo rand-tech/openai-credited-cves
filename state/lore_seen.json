@@ -1,5 +1,5 @@
 {
-  "last_run_date": "20261221",
+  "last_run_date": "20261222",
   "opened_finding_keys": [
     "+ mm-fix-address-wraparound-when-scanning-large-folio-ptes.patch added to mm-hotfixes-unstable branch",
     "+ mm-khugepaged-flush-deferred-unmaps-before-dropping-a-failed-folio.patch added to mm-hotfixes-unstable branch",
@@ -907,6 +907,7 @@
     "https://lore.kernel.org/all/2026121915-dusk-stainable-c345@gregkh",
     "https://lore.kernel.org/all/2026121923-pavement-sabbath-1368@gregkh",
     "https://lore.kernel.org/all/2026121928-sizing-pumice-cc22@gregkh",
+    "https://lore.kernel.org/all/20261221152440.30aeeab5@kernel.org",
     "https://lore.kernel.org/all/24287f78-a962-470f-99eb-2624d8ac3bad@linux.dev",
     "https://lore.kernel.org/all/24b80e47c623063ee9d717ff051a746b9d226a86.camel@kernel.org",
     "https://lore.kernel.org/all/2d8bd17f-3d1d-452c-8e81-716ca18a72ca@linux.dev",
