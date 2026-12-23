@@ -1,6 +1,6 @@
 {
   "last_fetch_timestamp": "2026-12-23T11:00:34.641Z",
-  "last_ghsa_modified": "2026-12-23T00:31:40Z",
+  "last_ghsa_modified": "2026-12-23T09:31:54Z",
   "pending_cve_ids": [
     "CVE-2026-97021"
   ],
@@ -478,6 +478,7 @@
     "GHSA-q7c8-gvvw-3pmg",
     "GHSA-qf4x-gfq5-hq46",
     "GHSA-qrpv-q767-xqq2",
+    "GHSA-r7w7-9xr2-qq2r",
     "GHSA-rwx9-wjgp-rvjv",
     "GHSA-rx3v-vhhq-68ch",
     "GHSA-v2m6-69vh-pvwr",
