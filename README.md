@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 469**
+**CURRENT CVE COUNT: 470**
 
 ## Distributions
 
@@ -36,6 +36,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-142621](https://www.cve.org/CVERecord?id=CVE-2026-142621) | 2026-12-22 | Grafana | Grafana OSS | 9.2 |  | OpenAI |
 | [CVE-2026-125632](https://www.cve.org/CVERecord?id=CVE-2026-125632) | 2026-12-22 | Samba | Samba | 7.5 |  | Red Hat would like to thank David Korczynski (Ada Logics), Hung Nguyen (Calif.io), James Burton, Milad Nasr, OpenAI Security Research, Ozgun Kultekin (Wakefield), and Vulness Security Research for reporting this issue. |
 | [CVE-2026-115437](https://www.cve.org/CVERecord?id=CVE-2026-115437) | 2026-12-17 | Intercede | MyID CMS | 5.3 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
 | [CVE-2026-115436](https://www.cve.org/CVERecord?id=CVE-2026-115436) | 2026-12-17 | Intercede | MyID CMS | 4.8 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |
