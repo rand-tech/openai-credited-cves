@@ -1,0 +1,12 @@
+cve: null
+ghsa: GHSA-6xcp-7mpr-m7wm
+date: '2026-05-11'
+vendor: pip
+product: open-webui
+cvss: 8.3
+credit: '@Kwstubbs (reporter)'
+status: published
+cve_link: null
+ghsa_link: https://github.com/advisories/GHSA-6xcp-7mpr-m7wm
+notes: null
+auto_discovered: true
