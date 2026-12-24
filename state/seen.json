@@ -1,6 +1,6 @@
 {
   "last_fetch_timestamp": "2026-12-24T08:44:40.090Z",
-  "last_ghsa_modified": "2026-12-23T22:00:03Z",
+  "last_ghsa_modified": "2026-12-24T06:31:32Z",
   "pending_cve_ids": [],
   "pending_ghsa_ids": [],
   "seen_cve_ids": [
@@ -477,6 +477,7 @@
     "GHSA-pr7f-p5mw-fc87",
     "GHSA-q67q-549q-p849",
     "GHSA-q7c8-gvvw-3pmg",
+    "GHSA-q8r4-cmhj-735j",
     "GHSA-qf4x-gfq5-hq46",
     "GHSA-qrpv-q767-xqq2",
     "GHSA-r7w7-9xr2-qq2r",
