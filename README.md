@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 471**
+**CURRENT CVE COUNT: 473**
 
 ## Distributions
 
@@ -37,6 +37,8 @@ This project is maintained on a best effort basis.
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
 | [ADV260003](https://msrc.microsoft.com/update-guide/vulnerability/ADV260003) | 2026-12-23 | Microsoft | SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983) | 7.4 |  | Dave Aitel with OpenAI \| Stefan Metzmacher with Samba-Team Credit from MSRC Security Update Guide acknowledgments |
+| [CVE-2026-157667](https://www.cve.org/CVERecord?id=CVE-2026-157667) | 2026-12-22 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
+| [CVE-2026-157519](https://www.cve.org/CVERecord?id=CVE-2026-157519) | 2026-12-22 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-142621](https://www.cve.org/CVERecord?id=CVE-2026-142621) | 2026-12-22 | Grafana | Grafana OSS | 9.2 |  | OpenAI |
 | [CVE-2026-125632](https://www.cve.org/CVERecord?id=CVE-2026-125632) | 2026-12-22 | Samba | Samba | 7.5 |  | Red Hat would like to thank David Korczynski (Ada Logics), Hung Nguyen (Calif.io), James Burton, Milad Nasr, OpenAI Security Research, Ozgun Kultekin (Wakefield), and Vulness Security Research for reporting this issue. |
 | [CVE-2026-115437](https://www.cve.org/CVERecord?id=CVE-2026-115437) | 2026-12-17 | Intercede | MyID CMS | 5.3 |  | Justin HOCQUEL, NCSC \| OpenAI Daybreak Red 5.6 |

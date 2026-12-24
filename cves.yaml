@@ -10,6 +10,30 @@
   ghsa_link: null
   notes: Credit from MSRC Security Update Guide acknowledgments
   auto_discovered: true
+- cve: CVE-2026-157667
+  ghsa: null
+  date: '2026-12-22'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Reported-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-157667
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
+- cve: CVE-2026-157519
+  ghsa: null
+  date: '2026-12-22'
+  vendor: Linux
+  product: Linux
+  cvss: null
+  credit: 'Signed-off-by: Kyle Zeng <kylebot@openai.com>'
+  status: published
+  cve_link: https://www.cve.org/CVERecord?id=CVE-2026-157519
+  ghsa_link: null
+  notes: null
+  auto_discovered: true
 - cve: CVE-2026-142621
   ghsa: null
   date: '2026-12-22'
