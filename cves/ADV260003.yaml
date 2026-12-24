@@ -1,0 +1,12 @@
+cve: ADV260003
+ghsa: null
+date: '2026-12-23'
+vendor: Microsoft
+product: SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
+cvss: 7.4
+credit: Dave Aitel with OpenAI | Stefan Metzmacher with Samba-Team
+status: published
+cve_link: https://msrc.microsoft.com/update-guide/vulnerability/ADV260003
+ghsa_link: null
+notes: Credit from MSRC Security Update Guide acknowledgments
+auto_discovered: true
