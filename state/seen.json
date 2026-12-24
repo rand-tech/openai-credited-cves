@@ -1,5 +1,5 @@
 {
-  "last_fetch_timestamp": "2026-12-24T00:00:58.640Z",
+  "last_fetch_timestamp": "2026-12-24T08:44:40.090Z",
   "last_ghsa_modified": "2026-12-23T22:00:03Z",
   "pending_cve_ids": [],
   "pending_ghsa_ids": [],
@@ -337,6 +337,7 @@
     "CVE-2026-156353",
     "CVE-2026-156593",
     "CVE-2026-158833",
+    "CVE-2026-159204",
     "CVE-2026-15943",
     "CVE-2026-16071",
     "CVE-2026-18203",
