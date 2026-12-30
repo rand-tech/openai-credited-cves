@@ -3,7 +3,7 @@
 ## Overview
 Tracking vulnerabilities that credit OpenAI researchers, including OpenAI Security Research, Codex Security, and work done in collaboration with OpenAI.
 
-**CURRENT CVE COUNT: 473**
+**CURRENT CVE COUNT: 474**
 
 ## Distributions
 
@@ -36,6 +36,7 @@ This project is maintained on a best effort basis.
 <!-- BEGIN_CVE_TABLE -->
 | CVE | Date | Vendor | Product | CVSS | KEV | Credit |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CVE-2026-161677](https://www.cve.org/CVERecord?id=CVE-2026-161677) | 2026-12-29 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
 | [ADV260003](https://msrc.microsoft.com/update-guide/vulnerability/ADV260003) | 2026-12-23 | Microsoft | SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983) | 7.4 |  | Dave Aitel with OpenAI \| Stefan Metzmacher with Samba-Team Credit from MSRC Security Update Guide acknowledgments |
 | [CVE-2026-157667](https://www.cve.org/CVERecord?id=CVE-2026-157667) | 2026-12-22 | Linux | Linux |  |  | Reported-by: Kyle Zeng <kylebot@openai.com> |
 | [CVE-2026-157519](https://www.cve.org/CVERecord?id=CVE-2026-157519) | 2026-12-22 | Linux | Linux |  |  | Signed-off-by: Kyle Zeng <kylebot@openai.com> |
