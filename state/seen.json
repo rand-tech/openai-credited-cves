@@ -1,5 +1,5 @@
 {
-  "last_fetch_timestamp": "2026-12-31T21:01:04.256Z",
+  "last_fetch_timestamp": "2027-01-01T16:01:21.737Z",
   "last_ghsa_modified": "2027-01-01T06:31:25Z",
   "pending_cve_ids": [],
   "pending_ghsa_ids": [],
@@ -420,7 +420,8 @@
     "CVE-2026-99805",
     "CVE-2026-99834",
     "CVE-2026-99835",
-    "CVE-2026-99915"
+    "CVE-2026-99915",
+    "CVE-2027-1975"
   ],
   "seen_ghsa_ids": [
     "GHSA-298x-8vc9-pjwx",
